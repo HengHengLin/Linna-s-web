@@ -1,7 +1,143 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T09:00:00+08:00",
+  "updatedAt": "2026-11-29T09:00:00+08:00",
   "entries": [
+    {
+      "id": "briefing-2026-11-29",
+      "kind": "briefing",
+      "title": "今日事实简报：美国耐用品订单、CrowdStrike 并购条款与矿业债务换股",
+      "category": "每日财经简报",
+      "date": "2026-11-29",
+      "summary": "基于美国人口普查局 11 月 25 日耐用品先行报告，以及 CrowdStrike 与 HeartSciences 最新 SEC 文件，区分总订单与核心分项、公告估值与最终支付结构，以及债务换股安排与已完成交易。",
+      "tags": [
+        "宏观",
+        "美国人口普查局",
+        "耐用品订单",
+        "股票",
+        "CrowdStrike",
+        "Zscaler",
+        "并购",
+        "Crypto",
+        "Bitcoin Mining",
+        "债务换股",
+        "稀释"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "updatedAt": "2026-11-29T09:00:00+08:00",
+      "sources": [
+        {
+          "title": "U.S. Census Bureau：Advance Report on Durable Goods — October 2026（25 November 2026）",
+          "url": "https://www.census.gov/manufacturing/m3/adv/current/index.html"
+        },
+        {
+          "title": "Zscaler / SEC Form 8-K：Agreement and Plan of Merger with CrowdStrike（filed 25 November 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1713683/000119312526471211/d115803d8k.htm"
+        },
+        {
+          "title": "HeartSciences / SEC Form 8-K：Fortitude Mining debt-exchange amendment（filed 27 November 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1468492/000121390026124612/ea0313805-8k_heartsciences.htm"
+        }
+      ],
+      "body": "## 更新时间\n\n北京时间 2026 年 11 月 29 日 09:00。以下只整理截至该时点已发布的官方资料，不含实时行情、买卖建议或 Linna 的个人观点。宏观资料为美国人口普查局 11 月 25 日发布的 10 月耐用品先行报告；股票与 Crypto 资料来自 SEC 文件，均需区分已签协议、附带条件与已经完成。\n\n## 宏观：耐用品新订单小幅增长，运输之外的分项更强\n\n美国人口普查局先行报告显示，10 月耐用品制造商新订单环比增加 0.2%，达到 3,467 亿美元；剔除运输设备后增长 0.5%，剔除国防后增长 0.4%。机械订单增长 1.8%，至 468 亿美元。运输设备规模大且波动高，因此总订单 0.2%不能完整代表更广泛的设备需求。\n\n耐用品出货增长 0.5%。订单和出货同时增加，为当月制造活动提供正面信号，但先行报告会修订，也没有单独证明实际产量、利润或未来资本开支持续加速。名义金额还可能受到价格和产品组合影响。\n\n支持解释是剔除运输后的订单增长高于总额、机械订单上升，需求并非只由单一大型运输订单推动；反方解释是一个月数据波动较大，企业可能提前下单，且高利率、库存与政策不确定性可能压低后续采购。后续应结合核心资本品、工厂订单修订、工业生产和企业资本开支指引。\n\n## 股票：CrowdStrike 与 Zscaler 签署并购协议，换股比例仍受发行上限约束\n\nCrowdStrike 11 月 22 日签署收购 Zscaler 的合并协议。按文件，每股 Zscaler 普通股拟换取 1.135 股 CrowdStrike A 类普通股；零碎股份以现金替代。这个固定比例使最终名义价值随 CrowdStrike 股价变化，不能把公告时点估值当作锁定现金价格。\n\n协议还设置 Nasdaq 发行上限：若按 1.135 比例发行会达到或超过 CrowdStrike 合并前已发行普通股的 20%，换股比例将下调，使发行量保持在“一股低于 20%”的水平，并用现金补足相应差额。最终股票与现金结构因此取决于交割时股本、转换证券和协议计算。\n\n交易预计在截至 2028 年 1 月 31 日的财年下半年完成，但仍需股东批准、监管许可与惯常条件。Zscaler 在部分终止情形下可能支付 14 亿美元终止费。支持解释是身份安全与终端、云安全平台可能扩大交叉销售；反方解释是产品重叠、整合执行、股权稀释、监管审查和客户迁移成本可能抵消协同。后续应核对代理材料、反垄断进程、留存率、整合成本和合并后利润率目标。\n\n## Crypto：矿业组合并前的债务换股，重点是条件、稀释和价格支持义务\n\nHeartSciences 文件披露，其与一名票据持有人约定债务交换安排。该持有人拟在此前宣布的 Fortitude Mining 业务合并完成后，把相应债务本金换成 HeartSciences A 类普通股；截至 11 月 25 日，相关票据本金及应计利息合计约 330 万美元。\n\n股份数量通过公式确定，目标与交割后 9.99%持股比例、反向拆股调整后的最低价格和实际换股价格相关。条款还包含现金补足机制：若债权人出售换得股份的净收入低于约定到期金额，公司可能承担差额。它不是简单的“330 万美元债务永久消失”，而是把偿债、股权稀释与市场出售结果连接起来。\n\n文件没有证明业务合并已经完成，换股也依赖交割等条件。支持解释是换股可能减少合并后现金偿债压力，并把债权人回收与股权价值联系起来；反方解释是 9.99%目标、反向拆股调整和现金补足可能对现有股东造成稀释与尾部现金义务，出售股份还可能形成市场压力。\n\n后续应核对业务合并交割、最终资本结构、反向拆股比例、实际换股价格、股份登记与出售节奏，以及现金补足是否触发。矿业相关公司结构不等于比特币价格敞口已经转化为可持续经营现金流。\n\n本简报仅作事实核验与研究线索，不构成投资建议。"
+    },
+    {
+      "id": "lesson-2026-11-29-tokenized-payments",
+      "kind": "lesson",
+      "title": "英文金融视频：代币化市场与支付体系如何在同一结算层相遇？",
+      "category": "金融英语与代币化支付",
+      "date": "2026-11-29",
+      "summary": "学习美联储 Christopher Waller 的官方英文视频与讲稿，用 tokenized market、smart contract、stablecoin、tokenized deposit、settlement asset 与 interoperability 拆解支付和资产代币化的制度边界。",
+      "tags": [
+        "金融英语",
+        "Federal Reserve",
+        "Payments",
+        "Tokenization",
+        "Stablecoins",
+        "Tokenized Deposits",
+        "Smart Contracts",
+        "Settlement"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "videoUrl": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
+      "duration": "美联储官方英文视频与完整讲稿；页面未显示可稳定核验的总时长；建议学习 30–35 分钟",
+      "sources": [
+        {
+          "title": "Federal Reserve Board：Considerations at the Intersection of Payments and Tokenized Markets（video and transcript, 17 November 2026）",
+          "url": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm"
+        }
+      ],
+      "body": "## 材料核验\n\n本课使用美联储 2026 年 11 月 17 日官方页面中的英文视频与完整讲稿 “Considerations at the Intersection of Payments and Tokenized Markets”。演讲者为美联储理事 Christopher J. Waller。官方页面提供视频入口与讲稿，但未显示可稳定核验的总时长，因此不编造总分钟数或逐秒时间戳。\n\n本条是一节日常金融英语课程；本周的英文 Crypto 演讲精听已由 11 月 23 日的 weekly 条目完成。本材料不代表 Linna 已观看、完成练习或形成个人观点。\n\n## 中文知识说明\n\nTokenization 是把资产、权利或账户状态表示为可在数字账本上转移的代币。它可能让资产转移、抵押品管理与支付在同一技术环境执行，但“记录在链上”不自动消除法律所有权、托管、合规和最终结算问题。\n\nSmart contract 是按预设条件执行状态变化的程序。它可以把交割与付款组合成 delivery-versus-payment，从而降低一方先交付、另一方不付款的 principal risk。不过代码只执行输入的规则；身份、数据源、法律最终性和异常处置仍需治理。\n\nStablecoin 通常以维持相对稳定价值为目标，可在代币化市场充当支付工具。关键问题不是名称，而是储备资产、赎回权、发行人信用、流动性和监管安排。Tokenized deposit 则代表银行存款负债的数字化形式，仍与银行资产负债表及存款制度相连。\n\nSettlement asset 是履行最终付款义务的资产。若交易资产在一种账本、支付资产在另一种账本，interoperability 决定两侧能否同步、安全地更新。即使前端交易 24/7 运作，银行、赎回、合规和流动性设施的工作时间仍可能造成错配。\n\nWaller 的制度问题可以概括为：创新是否提升竞争、效率和可编程性，同时保留货币的一致性、支付最终性与可信赎回。反方解释是，传统支付系统经过长期优化，迁移到新账本可能增加桥接、网络分裂、智能合约漏洞和新型挤兑风险。\n\n## 核心词汇\n\n- tokenized market：以数字代币记录和转移资产的市场。\n- smart contract：按预设规则执行的程序化合约。\n- stablecoin：以维持稳定价值为目标的数字代币。\n- tokenized deposit：银行存款负债的代币化表示。\n- settlement asset：用于最终履行付款义务的资产。\n- settlement finality：结算不可撤销、法律上最终完成的状态。\n- delivery-versus-payment：券款对付。\n- principal risk：本金交付风险。\n- redeem at par：按面值赎回。\n- reserve assets：支持赎回的储备资产。\n- interoperability：不同账本或系统之间的互操作性。\n- programmability：按规则自动执行的可编程性。\n- ledger fragmentation：账本碎片化。\n- run risk：集中赎回引发的挤兑风险。\n\n## 地道表达\n\n- sit at the intersection of payments and markets：处在支付与市场的交汇处。\n- settle a transaction in real time：实时结算一笔交易。\n- preserve the singleness of money：维持货币的一致性。\n- redeem an instrument at par：按面值赎回一种工具。\n- bridge separate ledgers：连接彼此分离的账本。\n- reduce principal risk：降低本金交付风险。\n- create a level playing field：创造公平竞争环境。\n- build trust into the system：把信任机制嵌入系统。\n- operate around the clock：全天候运行。\n- separate technological novelty from economic substance：把技术新颖性与经济实质区分开。\n\n## 学习方法\n\n第一遍画出四个角色：asset issuer、token holder、payment issuer、settlement operator。标出谁欠谁一项法律义务。\n\n第二遍把 stablecoin 与 tokenized deposit 分开：分别记录发行人、储备或资产支持、赎回路径和可能的最终结算资产。\n\n第三遍寻找演讲中对创新与风险的平衡表达。回答：哪些效率来自同一账本的原子结算，哪些问题仍必须依靠法律、监管和机构治理？\n\n第四遍做反方检验：假设智能合约代码正确，但支付代币不能及时赎回，delivery-versus-payment 是否仍然消除了信用风险？\n\n## 输出练习\n\n用 90 秒英文回答：\n\n“What must be true for a tokenized market to deliver safer and faster settlement?”\n\n必须使用 tokenized market、smart contract、settlement asset、delivery-versus-payment、redeem at par、interoperability 和 settlement finality。\n\n参考开头：\n\n“A tokenized market can settle faster only if the asset leg and the payment leg are legally and operationally connected. Smart contracts may automate delivery-versus-payment, but they cannot by themselves guarantee redemption at par or settlement finality.”\n\n再用 60 秒英文提出反方解释：为什么成熟的传统支付系统在某些场景下可能比新型代币网络更可靠。本材料用于金融英语与支付制度学习，不构成投资或法律建议。"
+    },
+    {
+      "id": "topic-2026-11-29-research-candidates",
+      "kind": "topic",
+      "title": "研究选题候选：放射性药物供应链、商业航天保险、碎片化成交量与代币化股票费用",
+      "category": "研究选题",
+      "date": "2026-11-29",
+      "summary": "本期提供四个待 Linna 选择的研究方向，分别检验 AI 在放射性药物中的真实瓶颈、商业发射风险分配、市场结构变化对量价信号的影响，以及代币化股票能否完整传递 ADR 经济权利。",
+      "tags": [
+        "AI生物医疗",
+        "Radiopharmaceuticals",
+        "航空航天",
+        "保险",
+        "Wyckoff",
+        "成交量",
+        "市场结构",
+        "RWA",
+        "Tokenized Securities",
+        "ADR"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "sources": [
+        {
+          "title": "FDA：Considerations for the Use of Artificial Intelligence To Support Regulatory Decision-Making for Drug and Biological Products（January 2025）",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological"
+        },
+        {
+          "title": "FDA：Oncology Therapeutic Radiopharmaceuticals — Dosage Optimization During Clinical Development（August 2025）",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/oncology-therapeutic-radiopharmaceuticals-dosage-optimization-during-clinical-development"
+        },
+        {
+          "title": "U.S. Department of Energy：Isotope R&D and Production",
+          "url": "https://www.energy.gov/science/ip/isotope-rd-and-production-doe-irp"
+        },
+        {
+          "title": "FAA：Commercial Space Transportation — Financial Responsibility（updated 2 May 2025）",
+          "url": "https://www.faa.gov/space/licenses/financial_responsibility"
+        },
+        {
+          "title": "SEC：Market Data Infrastructure Rules（9 December 2020）",
+          "url": "https://www.sec.gov/newsroom/press-releases/2020-311"
+        },
+        {
+          "title": "SEC：Market Activity Report Methodology（round-lot change effective 3 November 2025）",
+          "url": "https://www.sec.gov/featured-topics/market-structure-analytics/market-activity-report-methodology"
+        },
+        {
+          "title": "FINRA：OTC Equity Market Statistics — Average Daily Price and Volume",
+          "url": "https://otce.finra.org/otce/marketStatistics/averageDailyPriceVolume"
+        },
+        {
+          "title": "SEC：Statement on Tokenized Securities（28 January 2026）",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities"
+        },
+        {
+          "title": "SEC Investor Bulletin：American Depositary Receipts",
+          "url": "https://www.sec.gov/files/investor/alerts/adr-bulletin.pdf"
+        },
+        {
+          "title": "SEC Investor Advisory Committee：Recommendation on Tokenization of Equity Securities（12 March 2026）",
+          "url": "https://www.sec.gov/files/recommendation-tokenization-equity-securities.pdf"
+        }
+      ],
+      "body": "## 选题边界\n\n本期日期来自固定北京时间锚点 2026-10-10，每隔 5 天一期；2026-11-29 距锚点 50 天，是截至今日最近的到期日。以下仅为有来源的候选研究问题，不是 Linna 的观点、批准文章或投资建议。真实研究文章需由 Linna 选择并确认后再写。\n\n## 1. AI × 放射性药物：模型能优化患者和剂量，真正的护城河会不会仍是同位素与物流？\n\n为什么值得研究：AI 可以辅助影像分割、剂量估算、患者选择和监管证据生成，但治疗性放射性药物还受短半衰期同位素、反应堆或加速器产能、放射化学、质量放行与配送半径约束。这个题目能检验“算法优势”能否转化为可交付治疗能力。\n\n核心问题：在药物发现、伴随诊断、个体化剂量和产能调度中，AI 分别创造什么可测量价值？模型的 context of use、可信度和漂移如何验证？Ac-225、Lu-177 等供应瓶颈对收入、临床入组和单位经济性有多大影响？\n\n证据路径：用 FDA 的 AI 风险可信度框架界定模型证据；用放射性药物剂量优化指南拆分临床终点与剂量学；用 DOE Isotope Program 的生产品种、设施和短缺角色建立物理供应链。公司层面再核对产能、良率、运输时限、外包合同和患者等待时间。\n\n反方解释：供应稀缺可能随新增产能和替代同位素缓解；相反，算法即使不控制生产，也可能通过更高响应率、更低无效剂量和更好排程形成数据网络效应。需要避免把当前瓶颈永久化，也不能把回顾性模型性能当成临床 ROI。\n\n## 2. 商业航天：最大可能损失、交叉免责与保险如何改变发射合同的真实毛利？\n\n为什么值得研究：发射企业常用“订单额”和单次发射价格描述增长，但事故概率、保险、自保留存、客户赔偿、政府财产损失和停飞时间决定风险调整后的毛利。FAA 的 maximum probable loss 不是 maximum possible loss，恰好提供检验“尾部风险被谁承担”的入口。\n\n核心问题：MPL 如何转化为保险或托管资金要求？交叉免责覆盖哪些参与者、哪些损失仍留在运营商资产负债表？一次事故对保费、发射节奏、客户退款和供应链固定成本的二阶影响是什么？\n\n证据路径：从 FAA Part 440 财务责任页面建立监管边界，逐项读取运营商保险、客户合同、发射失败条款和风险因素；把名义订单额调整为取消概率、发射窗口延迟、保险成本与资本占用后的期望现金流。\n\n反方解释：成熟火箭的复用和飞行记录可能降低单位风险，政府赔偿框架与交叉免责也能限制极端负债；另一方面，MPL 是概率估计而非损失上限，停飞和声誉损失未必由责任保险覆盖。不能把“有保险”等同于经济风险完全转移。\n\n## 3. 威科夫与量价分析：圆手单位和场外成交改变后，传统“量增价涨”信号还可比吗？\n\n为什么值得研究：威科夫方法把成交量与价格行为视为供需线索，但高价股的 odd-lot、场外成交和不同数据源覆盖范围会改变可见成交量。2025 年生效的分层 round-lot 定义还会造成制度断点，历史回测若不调整，可能把统计口径变化误认为市场行为变化。\n\n核心问题：交易笔数、股数、美元成交量和可见报价中，哪一种最接近“努力与结果”？odd-lot 与场外成交的缺失或延迟如何影响吸筹、派发和突破确认？新 round-lot 规则前后如何建立可比序列？\n\n证据路径：用 SEC 的市场数据基础设施规则与 Market Activity Report 方法说明 round-lot 和 odd-lot 口径；用 FINRA OTC/ORF 月度统计验证场外市场的成交结构；按价格分层、流动性和交易场所重做事件研究，并设置只用公开合并数据的可复现基线。\n\n反方解释：价格最终整合多个场所的信息，日线级总成交量可能仍足以识别大趋势；制度断点对短周期信号影响更大，对周线积累阶段未必致命。也可能是波动率、新闻和指数再平衡解释信号，而非“主力”行为。\n\n## 4. RWA／代币化股票：链上 24/7 交易能否完整传递 ADR 的股息、投票和费用？\n\n为什么值得研究：代币化股票可能代表发行人原生证券，也可能只是第三方持有传统证券后发行的权利。若底层是 ADR，还叠加存托行、托管费、汇率、税务、公司行动与投票传递。前端 24/7 流动性不等于底层权利和总回报无摩擦。\n\n核心问题：代币持有人拥有底层证券、证券权益还是对发行人的合同请求权？股息、投票、拆股、退市和 ADR 终止如何传递？存托服务费、链上费用和买卖价差会造成多少 total-return leakage？非交易时段如何定价和赎回？\n\n证据路径：用 SEC 2026 年 tokenized securities taxonomy 区分发行人和第三方模型；用 SEC ADR 投资者公告建立 custody fee、存托协议和公司行动清单；再用 Investor Advisory Committee 建议核对最佳执行、托管、披露和投资者保护。对具体产品逐条读取法律条款和费用表。\n\n反方解释：透明智能合约和自动化公司行动可能降低后台成本，竞争也可能压低费用；但第三方代币可能增加一层信用、桥接与运营风险。比较时必须用相同经济权利和净收益率，不能只比较交易时长。\n\n## 下一步\n\n若 Linna 选择其中一题，先建立事实、推断、假设与观点四栏证据表，再定义可证伪问题、反方机制和改变判断的条件。自动更新不代替该确认步骤。"
+    },
     {
       "id": "briefing-2026-11-28",
       "kind": "briefing",
