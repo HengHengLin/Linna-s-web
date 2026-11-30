@@ -1,7 +1,120 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T09:00:00+08:00",
+  "updatedAt": "2026-11-30T09:00:00+08:00",
   "entries": [
+    {
+      "id": "briefing-2026-11-30",
+      "kind": "briefing",
+      "title": "今日事实简报：美国银行信用、Fulcrum 特别股息与 HYPE／ZEC 事件合约",
+      "category": "每日财经简报",
+      "date": "2026-11-30",
+      "summary": "基于美联储 11 月 27 日 H.8、Fulcrum 同日 SEC 文件及 CFTC 11 月 25 日产品备案，区分结构调整与信贷趋势、估算股息与最终分派，以及交易所自我认证与监管背书。",
+      "tags": [
+        "宏观",
+        "Federal Reserve",
+        "银行信用",
+        "存款",
+        "股票",
+        "Fulcrum Therapeutics",
+        "特别股息",
+        "并购",
+        "Crypto",
+        "HYPE",
+        "ZEC",
+        "事件合约",
+        "CFTC"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "updatedAt": "2026-11-30T09:00:00+08:00",
+      "sources": [
+        {
+          "title": "Federal Reserve Board：Assets and Liabilities of Commercial Banks in the United States — H.8（27 November 2026）",
+          "url": "https://www.federalreserve.gov/releases/h8/Current/"
+        },
+        {
+          "title": "Fulcrum Therapeutics / SEC Form 8-K：Pre-Closing Cash Dividend（filed 27 November 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526479975/d150924d8k.htm"
+        },
+        {
+          "title": "CFTC：ZCash (ZEC) Strike Event Contract — product filing 68730（25 November 2026）",
+          "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationProducts/68730"
+        },
+        {
+          "title": "CFTC：Hyperliquid (HYPE) Strike Event Contract — product filing 68731（25 November 2026）",
+          "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizationProducts/68731"
+        },
+        {
+          "title": "CFTC：NADEX d/b/a Crypto.com Derivatives North America registration record",
+          "url": "https://www.cftc.gov/IndustryOversight/IndustryFilings/ClearingOrganizations/38"
+        }
+      ],
+      "body": "## 更新时间\n\n北京时间 2026 年 11 月 30 日 09:00。以下只整理截至该时点已发布的官方资料，不含实时行情、买卖建议或 Linna 的个人观点。宏观数据截至 11 月 18 日；股票资料为 11 月 27 日 SEC 文件；Crypto 产品备案日期为 11 月 25 日。\n\n## 宏观：银行信用继续增长，但 72 亿美元资产转移不能当作真实收缩\n\n美联储 H.8 显示，10 月美国商业银行 bank credit 按季调、断点调整后的简单年率增长 6.2%，其中贷款和租赁增长 8.5%，商业与工业贷款增长 11.6%。同期存款增长 9.6%，大额定期存款增长 24.7%，银行借款增长 39.7%。这些是月度变化年化后的速度，不是一个月实际增长了相同比例。\n\n截至 11 月 18 日当周，季调后的商业银行 bank credit 为 20.1474 万亿美元，高于前一周的 20.1347 万亿美元。单周增加约 127 亿美元，但高频周度数据会修订，也会受结算日和资产分类影响。\n\n本次发布特别说明，国内注册商业银行在截至 11 月 18 日的一周向非银行机构转移了 72 亿美元资产和负债，主要影响汽车贷款、其他消费贷款、贷款损失准备和现金资产。H.8 的增长率会对达到门槛的非银行结构活动进行断点调整，因此原始余额变化与经济意义上的新放贷不是同一概念。\n\n支持解释是贷款、存款和总银行信用在 10 月均保持正增长，企业信贷增速较强；反方解释是大额定存和借款增长较快，可能反映资金成本与负债结构变化，不能只看资产扩张判断银行盈利质量。后续应结合净息差、贷款损失准备、拖欠率和大小银行分项，而不是把一个月的年化增速外推。\n\n## 股票：Fulcrum 特别股息是并购前净现金分配，金额仍会调整\n\nFulcrum Therapeutics 董事会宣布与 Slate Medicines 拟议合并相关的交割前特别现金股息，估算总额最高约 2.757 亿美元、每股最高约 3.6095 美元。记录日为 12 月 7 日，公司计划在 12 月 10 日把实际分配金额支付给过户代理，再由后者向股东分派。\n\n这不是已经锁定的最终每股金额。估算以 Fulcrum 11 月 25 日约 7,638 万股流通股及交割时净现金超过 2,030 万美元的部分为基础；实际分派可能更高或更低，并取决于合并协议下的最终净现金计算。\n\n估算总额包含约 700 万美元早期胎儿血红蛋白资产出售款。若该款没有在交割前进入托管，股息估算将降至约 2.687 亿美元、每股约 3.5178 美元。公司预计股东 12 月 3 日表决合并，若条件满足，合并约在 12 月 11 日完成。\n\n支持解释是交割前把超额现金返还现有股东，可避免这些现金在合并后被稀释；反方解释是股息本质上减少公司净现金，股价通常会反映除息，且合并、资产出售与最终净现金仍有条件。文件没有给出除息日，不能仅凭记录日推断谁经济上获得股息。后续应核对最终分派公告、Nasdaq 除息处理、股东表决和交割文件。\n\n## Crypto：HYPE 与 ZEC 事件合约完成产品自我认证，不等于监管机构评价代币\n\nCFTC 产品备案显示，NADEX 以 Crypto.com Derivatives North America 名义提交的 Hyperliquid（HYPE）和 ZCash（ZEC）Strike Event Contract 均在 11 月 25 日标为 Certified，产品类型为 swap、类别为金融工具。HYPE 文件说明，合约结果基于特定日期和时点的 HYPE 价格；它是价格事件合约，不是现货代币所有权，也不是永续合约。\n\n这里的 Certified 是交易所在《商品交易法》和 CFTC Regulation 40.2 下提交产品自我认证的状态。它说明交易所声明产品符合适用规则并完成备案流程，不应写成 CFTC 对 HYPE、ZEC 的价值、安全性或投资适当性作出背书。\n\nCDNA 的 CFTC 注册记录显示，其前身为 HedgeStreet，后以 NADEX 及 Crypto.com Derivatives North America 名义运营，可清算保证金期货和全额抵押的期货、期权及互换。产品是否上线、面向谁、结算价格来源、到期时间和争议处理仍应以交易所最终规则与上市公告为准。\n\n支持解释是受监管场所增加加密价格事件产品，可扩大合规交易工具和风险表达方式；反方解释是二元或区间式事件合约的收益结构、流动性和定价误差与持有现货完全不同，短到期还可能放大噪声。后续应核对正式上市时间、合约面值、价格源、结算窗口、费用和客户准入。\n\n本简报仅作事实核验与研究线索，不构成投资建议。"
+    },
+    {
+      "id": "lesson-2026-11-30-transmission-finance",
+      "kind": "lesson",
+      "title": "英文金融视频：为什么电网融资比建电厂更难吸引私人资本？",
+      "category": "金融英语与基础设施融资",
+      "date": "2026-11-30",
+      "summary": "学习世界银行 COP31 官方活动回放，用 transmission network、independent power transmission、bankable project、regulated revenue、risk allocation 与 crowd in 拆解输电项目融资。",
+      "tags": [
+        "金融英语",
+        "World Bank",
+        "Infrastructure Finance",
+        "Transmission",
+        "Project Finance",
+        "Private Capital",
+        "Regulation"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "videoUrl": "https://www.worldbank.org/en/events/2026/11/10/transmission-impossible-financing-the-grid",
+      "duration": "世界银行官方 Event Replay；页面未显示可稳定核验的总时长；建议学习 30 分钟",
+      "sources": [
+        {
+          "title": "World Bank Group：Transmission Impossible — Unlocking Finance for Electrification（event replay, 10 November 2026）",
+          "url": "https://www.worldbank.org/en/events/2026/11/10/transmission-impossible-financing-the-grid"
+        }
+      ],
+      "body": "## 材料核验\n\n本课使用世界银行集团 2026 年 11 月 10 日 COP31 活动页面的英文回放 “Transmission Impossible: Unlocking Finance for Electrification”。官方页面明确提供 Event Replay，并说明研究背景、融资缺口和巴西、印度及非洲案例，但未显示可稳定核验的总时长，因此不编造分钟数或逐秒时间戳。\n\n页面给出的量级是：发展中国家输电投资需要增加到约每年 700 亿美元，约为当前水平的两倍，公共财政和发展机构无法单独承担。本材料不代表 Linna 已完成观看或形成个人观点。\n\n## 中文知识说明\n\nTransmission network 是把发电端连接到负荷中心的高压输电网络。新建风电或光伏即使成本下降，如果没有并网、跨区输电和系统调度能力，也无法把电稳定卖给用户，因此电网是能源投资的“瓶颈资产”。\n\n输电项目比单个电厂更难项目融资，因为收入通常依赖监管定价、长期可用性付款或系统收费，而不是直接出售一种可自由定价的商品。投资者首先要问：谁付费、费率如何调整、建设延误和需求不足由谁承担？\n\nIndependent power transmission 把部分输电线路的建设、融资和运营交给独立项目公司，政府或系统运营商通过竞争招标选择投资者。巴西和印度的经验说明，主动规划、清晰监管、标准化合同和可执行的土地与许可安排，可以把政策目标转化为 bankable project。\n\nRisk allocation 是项目能否融资的核心。征地、许可、汇率、利率、建设、并网、可用性和政治风险若全部压给私人投资者，要求回报会过高；若全部由政府承担，又可能形成财政或有负债。开发性金融机构可通过担保、混合融资或项目准备降低难以由市场管理的风险。\n\nCrowd in private capital 不等于公共部门退出。公共部门仍要负责系统规划、监管可信度、招标和支付机制；私人资本更适合承担可计量、可管理并有长期现金流补偿的建设和运营风险。\n\n反方解释是，输电具有自然垄断属性，过度依赖私人项目可能造成合同碎片、再谈判和高资本成本。即使融资到位，供应链、土地、社区接受度和系统运营能力也可能继续限制交付。\n\n## 核心词汇\n\n- transmission network：输电网络。\n- grid infrastructure：电网基础设施。\n- independent power transmission：独立输电项目模式。\n- project finance：项目融资。\n- bankable project：具备融资可行性的项目。\n- regulated revenue：监管定价形成的收入。\n- availability payment：按设施可用性支付的款项。\n- competitive tender：竞争性招标。\n- risk allocation：风险分配。\n- contingent liability：或有负债。\n- credit enhancement：信用增级。\n- blended finance：混合融资。\n- right of way：线路通行权。\n- cost recovery：成本回收。\n- crowd in private capital：带动私人资本进入。\n\n## 地道表达\n\n- unlock finance for transmission：释放输电融资。\n- turn a policy pipeline into bankable projects：把政策项目储备转化为可融资项目。\n- provide predictable cost recovery：提供可预期的成本回收机制。\n- allocate risk to the party best able to manage it：把风险分配给最有能力管理的一方。\n- attract long-term institutional capital：吸引长期机构资本。\n- crowd in rather than crowd out private investment：带动而非挤出私人投资。\n- overcome permitting and right-of-way bottlenecks：克服许可和线路通行权瓶颈。\n- scale investment without overloading public balance sheets：在不过度增加公共资产负债表压力的情况下扩大投资。\n\n## 输出练习\n\n用 90 秒英文回答：\n\n“What makes a transmission project bankable for private investors?”\n\n必须使用 transmission network、regulated revenue、competitive tender、risk allocation、availability payment、credit enhancement、contingent liability 和 crowd in。\n\n参考开头：\n\n“A transmission project becomes bankable when investors can see a credible revenue mechanism, a realistic construction plan and enforceable risk allocation. Competitive tenders can lower costs, but they work only when permitting and cost recovery are predictable.”\n\n再用 60 秒英文提出反方解释：为什么私人资本成本可能高于主权融资，以及这种差额在什么条件下仍然值得支付。本材料用于金融英语与基础设施融资学习，不构成投资建议。"
+    },
+    {
+      "id": "weekly-2026-11-30-tokenization-liquidity",
+      "kind": "weekly",
+      "title": "本周 Crypto 英语精听：代币化会缓解流动性压力，还是加快挤兑？",
+      "category": "Crypto 英语精听与金融稳定",
+      "date": "2026-11-30",
+      "summary": "精听美联储 Lisa Cook 关于资产代币化的官方视频与讲稿，区分 direct issuance 与 representation of legacy assets，并用 liquidity transformation、run risk、24/7 settlement、collateral mobility 和 interconnectedness 分析风险传导。",
+      "tags": [
+        "Crypto英语",
+        "Federal Reserve",
+        "Tokenization",
+        "Liquidity",
+        "Run Risk",
+        "Collateral",
+        "Financial Stability",
+        "DLT"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "videoUrl": "https://www.federalreserve.gov/newsevents/speech/cook20260508a.htm",
+      "duration": "美联储官方视频与完整英文讲稿；页面未显示可稳定核验的总时长；建议精听 30 分钟",
+      "sources": [
+        {
+          "title": "Federal Reserve Board：Perspectives on Tokenization and Implications for the Financial System（video and transcript, 8 May 2026）",
+          "url": "https://www.federalreserve.gov/newsevents/speech/cook20260508a.htm"
+        },
+        {
+          "title": "Federal Reserve Board：Accessible Version — Perspectives on Tokenization and Implications for the Financial System",
+          "url": "https://www.federalreserve.gov/newsevents/speech/cook20260508a1.htm"
+        }
+      ],
+      "body": "## 材料核验\n\n本周精听使用美联储理事 Lisa D. Cook 2026 年 5 月 8 日在 BCEAO 数字资产会议上的官方英文视频与讲稿 “Perspectives on Tokenization and Implications for the Financial System”。美联储日历将该场列为 Watch Live，同页保留完整讲稿与无障碍版本。\n\n页面未显示可稳定核验的总时长，因此本条不编造视频总分钟数或时间戳。以下练习基于官方讲稿中的定义、机会和金融稳定段落，不代表 Linna 已完成精听或认同演讲者观点。\n\n## 中文知识说明\n\nCook 先把代币化资产分成两类。Directly issued asset 直接在 DLT 上发行和托管，所有权转移发生在链上；representation of a conventional asset 则把传统市场中已经发行、仍由既有托管和清算系统持有的资产映射为代币。两类产品的法律权利、托管和违约路径不同，不能只看前端都叫 token。\n\n代币化可能提高 collateral mobility。资产可更快转移、编程并用于满足保证金需求，24/7 settlement 还可能在传统营业时间之外提供日内流动性。如果机构能直接交付合格的代币化资产，而不必先赎回基金换现金，压力时期的被动卖出可能减少。\n\n相反，liquidity transformation 仍然存在：可随时按面值赎回的代币，背后可能持有流动性较差的资产。更快、更连续的交易和赎回渠道，也可能让持有人在风险出现时更快撤出，形成 run risk。\n\nInterconnectedness 决定冲击如何传播。代币被用于抵押品、流动性工具或储备资产后，链上市场与银行、基金、清算和传统证券市场之间会形成更多连接。若发行人交叉持有彼此负债，一方出售储备资产可能同时打击另一方。\n\n关键不是“区块链是否透明”，而是能否看清法律所有权、储备、托管、杠杆和跨平台敞口。公开链提供交易记录，不代表钱包背后的经济主体和表外义务都可识别。\n\n反方解释是，同一种互联既可能传导风险，也可能扩大流动性来源；如果代币化基金份额能直接用于保证金，投资者不必赎回并迫使基金出售资产。方向取决于市场设计、可接受抵押品、赎回规则和压力时的最终结算安排。\n\n## 精听词汇\n\n- distributed ledger technology：分布式账本技术。\n- directly issued asset：直接在账本上发行的资产。\n- reference asset：被代币映射的底层资产。\n- legally enforceable claim：法律上可执行的权利请求。\n- liquidity transformation：流动性转换。\n- maturity transformation：期限转换。\n- run risk：挤兑风险。\n- collateral mobility：抵押品流动能力。\n- intraday liquidity：日内流动性。\n- margin call：追加保证金要求。\n- interconnectedness：相互关联性。\n- cross holdings：交叉持有。\n- shock transmission：冲击传导。\n- public blockchain：公有链。\n- settlement flexibility：结算灵活性。\n\n## 地道表达\n\n- should the innovation scale：如果这种创新扩大到相当规模。\n- manifest in new or different ways：以新的或不同的方式显现。\n- redeem on demand and at par：按需、按面值赎回。\n- alleviate the need to sell assets：减少出售资产的必要。\n- post collateral outside the trading day：在常规交易时段之外提交抵押品。\n- expand the channels of shock transmission：扩大冲击传导渠道。\n- amplify shocks across markets：放大跨市场冲击。\n- weigh opportunities against vulnerabilities：权衡机会与脆弱性。\n\n## 四遍精听\n\n第一遍只记录演讲的三段结构：opportunities、financial-stability considerations、the Fed’s role。不要暂停。\n\n第二遍区分 directly issued asset 与 representation of a conventional asset，分别写出发行、托管和所有权记录在哪里。\n\n第三遍聚焦 liquidity transformation、run risk、24/7 settlement、collateral 和 cross holdings。画出“代币持有人—发行人—储备资产—传统市场”的传导链。\n\n第四遍寻找双向机制：哪一句说明代币化可能减少赎回和资产出售，哪一句说明它可能增加连接和冲击传播？用自己的英文复述，不复制整段讲稿。\n\n## 输出练习\n\n用 90 秒英文回答：\n\n“Can tokenization reduce liquidity risk and increase run risk at the same time?”\n\n必须使用 direct issuance、reference asset、liquidity transformation、redeem at par、collateral mobility、24/7 settlement、interconnectedness 和 shock transmission。\n\n参考开头：\n\n“Yes. Tokenization can improve collateral mobility and reduce the need to sell assets for cash, but a token that is redeemable at par may still perform liquidity transformation. Faster access can therefore provide liquidity in normal times and accelerate runs under stress.”\n\n再用 60 秒英文给出反方解释：在什么市场设计下，更多互联反而能分散而不是放大风险。本材料用于 Crypto 英语与金融稳定学习，不构成投资或法律建议。"
+    },
     {
       "id": "briefing-2026-11-29",
       "kind": "briefing",
