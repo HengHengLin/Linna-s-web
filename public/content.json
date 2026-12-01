@@ -1,7 +1,91 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T09:00:00+08:00",
+  "updatedAt": "2026-12-01T09:00:00+08:00",
   "entries": [
+    {
+      "id": "briefing-2026-12-01",
+      "kind": "briefing",
+      "title": "今日事实简报：美国实际长端利率、Leonardo DRS 收购与 Strategy 资本结构",
+      "category": "每日财经简报",
+      "date": "2026-12-01",
+      "summary": "基于美联储 11 月 30 日 H.15 与两份同日 SEC 文件，区分名义利率与实际资本成本、收购协同与前瞻性预期，以及 BTC 增持、优先股回购和现金储备之间的资本结构关系。",
+      "tags": [
+        "宏观",
+        "Federal Reserve",
+        "美债",
+        "实际利率",
+        "股票",
+        "Leonardo DRS",
+        "Raft",
+        "国防科技",
+        "Crypto",
+        "Strategy",
+        "Bitcoin",
+        "优先股",
+        "资本结构"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "updatedAt": "2026-12-01T09:00:00+08:00",
+      "sources": [
+        {
+          "title": "Federal Reserve Board：Selected Interest Rates — H.15（released 30 November 2026）",
+          "url": "https://www.federalreserve.gov/releases/h15/"
+        },
+        {
+          "title": "Leonardo DRS / SEC Form 8-K：Completion of Raft Acquisition（filed 30 November 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1833756/000183375626000046/drs-20261130.htm"
+        },
+        {
+          "title": "Leonardo DRS / SEC Exhibit 99.1：Raft Closing Press Release（30 November 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1833756/000183375626000046/exhibit991-raftclosing.htm"
+        },
+        {
+          "title": "Strategy / SEC Form 8-K：BTC Purchases, MSTR Sales, STRC Repurchase and Cash Reserves（filed 30 November 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm"
+        }
+      ],
+      "body": "## 更新时间\n\n北京时间 2026 年 12 月 1 日 09:00。以下只整理截至该时点已发布的官方资料，不含实时行情、买卖建议或 Linna 的个人观点。美债数据为美联储 11 月 30 日发布、截至 11 月 27 日的 H.15；股票与 Crypto 资料均来自 11 月 30 日提交的 SEC 文件。\n\n## 宏观：名义与实际长端收益率都处高位，期限压力不能只归因于通胀预期\n\n美联储 H.15 显示，11 月 27 日美国国债恒定期限收益率为：2 年期 4.69%、5 年期 4.74%、10 年期 4.94%、30 年期 5.33%。同日通胀保值国债实际收益率为：5 年期 2.58%、10 年期 2.79%、30 年期 3.19%。有效联邦基金利率为 3.88%，银行最优惠贷款利率为 7.00%，一级信贷利率为 4.00%。\n\n用 10 年期名义收益率 4.94% 减去同期限实际收益率 2.79%，可机械得到约 2.15 个百分点的盈亏平衡通胀代理值。它包含通胀风险溢价和流动性差异，不能直接写成市场的纯通胀预测。\n\n支持解释是实际长端收益率较高，说明长期资本成本本身就在压制久期较长的股票、房地产和基础设施估值；反方解释是恒定期限收益率来自曲线估算，单日读数也可能受供给、期限溢价和流动性影响。后续应同时观察实际收益率、期限溢价、通胀互换和财政发行，而不是只用名义利率判断货币政策预期。\n\n## 股票：Leonardo DRS 以 4.5 亿美元收购 Raft，战略协同与整合风险并存\n\nLeonardo DRS 11 月 30 日 Form 8-K 及其新闻稿显示，公司已完成对 Raft, LLC 的收购。交易为全现金 4.5 亿美元，仍可能按交割后调整；资金来自手头现金与循环信贷安排。Raft 提供开放架构任务软件、多域数据融合和人工智能能力，交易意在扩大 Leonardo DRS 对美国空军和太空军的服务。\n\n公司预计交易在首个完整年度增厚调整后稀释每股收益；这是管理层的前瞻性预期，不是已实现结果。交易还预计带来可在 15 年内实现、现值约 5,000 万美元的税收利益。\n\n支持解释是软件、数据融合与既有国防平台业务可形成交叉销售，并增加更轻资产的软件收入；反方解释是 4.5 亿美元现金对价与新增循环信贷会提高资金占用，客户集中、人员留存、合同执行和系统整合均可能侵蚀协同。后续应核对收购会计、商誉、净杠杆、Raft 收入与利润贡献，以及调整后 EPS 与 GAAP EPS 的差异。\n\n## Crypto：Strategy 同周买入 BTC、回购 STRC，融资结构比单一持仓数字更重要\n\nStrategy 11 月 30 日 Form 8-K 显示，11 月 23 日至 29 日公司出售 254,144 股 MSTR，净得款约 2,280 万美元；同期以约 7,150 万美元购入 1,195 枚 BTC，含费用平均每枚 59,842 美元。文件说明其中 2,280 万美元来自普通股销售，另外约 4,870 万美元来自 USD Cash。\n\n截至 11 月 29 日，公司持有 852,500 枚 BTC，累计成本约 643.0 亿美元、含费用平均成本每枚 75,424 美元。同周公司还用 USD Cash 约 2.271 亿美元回购 2,316,243 股 STRC 优先股，并支付约 1,710 万美元优先股股息。\n\n截至 11 月 29 日，公司报告 USD Reserve 约 37.1 亿美元、USD Cash 约 8.106 亿美元；储备主要意在支付优先股股息和债务利息。这里的“储备”与可自由追加 BTC 的现金不是同一概念，且文件没有给出 11 月 29 日 BTC 公允价格，因此不能仅凭累计平均成本断言账面盈亏。\n\n支持解释是普通股融资、现金储备和优先股回购共同管理资本结构与偿付缓冲；反方解释是持续依赖证券融资会稀释普通股股东，而优先股股息、债务利息与 BTC 波动叠加可能提高流动性压力。后续应跟踪各类 ATM 剩余额度、现金用途限制、优先股覆盖、债务到期和 BTC 抵押安排。\n\n本简报仅作事实核验与研究线索，不构成投资建议。"
+    },
+    {
+      "id": "lesson-2026-12-01-sovereign-debt-viability",
+      "kind": "lesson",
+      "title": "英文金融视频：IMF 如何判断主权债务重组能否恢复外部可持续性？",
+      "category": "金融英语与主权债务",
+      "date": "2026-12-01",
+      "summary": "精听 IMF 主权债务重组与透明度官方会议视频，用 external viability、financing assurances、DSA、debt relief envelope 与 inter-creditor equity 区分流动性问题、偿付能力问题和 IMF 的制度边界。",
+      "tags": [
+        "金融英语",
+        "IMF",
+        "Sovereign Debt",
+        "Debt Restructuring",
+        "Debt Transparency",
+        "Financing Assurances",
+        "DSA",
+        "External Viability"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "videoUrl": "https://www.imf.org/en/videos/view/6405413765112",
+      "duration": "1 小时 10 分 41 秒；建议分三轮学习 35 分钟",
+      "sources": [
+        {
+          "title": "IMF：Restoring Medium-Term External Viability — Debt Restructuring and Transparency（video, 21 September 2026）",
+          "url": "https://www.imf.org/en/videos/view/6405413765112"
+        },
+        {
+          "title": "IMF：Legal Department 80-Year Anniversary — Conference Agenda（21 September 2026）",
+          "url": "https://www.imf.org/en/news/seminars/conferences/2026/09/21/imf-legal-department-80-year-anniversary"
+        },
+        {
+          "title": "IMF：Guidance Note on Financing Assurances, Sovereign Arrears Policies and the Fund’s Role in Debt Restructurings（November 2024）",
+          "url": "https://www.imf.org/-/media/files/publications/pp/2024/english/ppea2024053.pdf"
+        }
+      ],
+      "body": "## 材料核验\n\n本课使用 IMF 2026 年 9 月 21 日官方会议视频 “Restoring Medium-Term External Viability: The IMF’s Role and Legal Aspects of Debt Restructuring and Transparency”。IMF 视频页标注时长 1:10:41；会议议程列明该场由 IMF 战略、政策与审查部主任 Christian Mumssen 主持，讨论 IMF 在恢复中期外部可持续性、主权债务重组和债务透明度中的作用。\n\n为避免把讨论嘉宾的观点误写成 IMF 规则，本课另以 IMF 2024 年公开的 Financing Assurances and Sovereign Arrears Policies 指引核对关键制度。本材料不代表 Linna 已完成观看或形成个人观点。\n\n## 中文知识说明\n\nMedium-term external viability 指一国在中期能够通过政策调整、融资和必要的债务处理弥合国际收支缺口，并恢复可持续的对外支付能力。它不等于短期现金暂时够用，也不等于债务比率立刻下降。\n\nFinancing assurances 是 IMF 安排中的核心约束。所有受支持项目都要证明计划期内没有未覆盖的国际收支融资缺口；若债务不可持续，还需要债务处理或新增融资使债务在前瞻基础上恢复可持续。IMF 可以评估所需减债“包络”，但通常不替债务国和债权人谈判具体条款。\n\nDebt sustainability 与 liquidity problem 要区分。流动性问题可能通过展期或新增融资解决；偿付能力问题则需要更深的期限、利率或本金调整。误判会造成两种风险：对可偿付国家过度减记，或对不可持续债务不断加新贷款。\n\nDebt transparency 决定分析能否可信。未披露的抵押、担保、国企负债、保密条款或复杂的债权人优先顺序，会让债务可持续性分析低估真实负担，也会使不同债权人难以比较待遇。\n\n支持解释是明确的融资保证、公开债务数据和可执行的集体行动条款能缩短谈判、减少搭便车；反方解释是过早公布敏感信息可能削弱谈判空间，而债务重组本身也可能损害市场准入、银行资产负债表和国内养老金。制度设计要在透明、速度、公平与金融稳定之间权衡。\n\n## 核心词汇\n\n- medium-term external viability：中期外部可持续性。\n- balance-of-payments gap：国际收支融资缺口。\n- financing assurances：融资保证。\n- debt sustainability analysis (DSA)：债务可持续性分析。\n- debt treatment：债务处理。\n- debt relief envelope：所需减债范围。\n- sovereign arrears：主权欠款。\n- official bilateral creditor：官方双边债权人。\n- private creditor：私人债权人。\n- inter-creditor equity：债权人之间的公平待遇。\n- collective action clause：集体行动条款。\n- maturity extension：延长期限。\n- principal haircut：本金减记。\n- collateralized debt：抵押债务。\n- contingent liability：或有负债。\n- market access：市场融资能力。\n\n## 地道表达\n\n- restore medium-term external viability：恢复中期外部可持续性。\n- close the balance-of-payments financing gap：弥合国际收支融资缺口。\n- provide credible financing assurances：提供可信的融资保证。\n- determine the envelope of debt relief：确定所需减债范围。\n- bring debt back to a sustainable path：使债务回到可持续轨道。\n- negotiate in good faith with creditors：与债权人善意谈判。\n- improve the perimeter of debt disclosure：扩大债务披露覆盖范围。\n- preserve comparability of treatment：保持债权人待遇的可比性。\n- avoid an extend-and-pretend strategy：避免以展期掩盖不可持续债务。\n- regain durable market access：恢复可持续的市场融资能力。\n\n## 精听方法\n\n第一遍只记录三类参与者：债务国、官方债权人、私人债权人。标出 IMF 在分析、融资与谈判中的边界。\n\n第二遍记录演讲者如何区分 liquidity、solvency、financing assurances 和 debt transparency；每个概念写一个错误使用的反例。\n\n第三遍画出逻辑链：国际收支缺口 → 政策调整与外部融资 → DSA → 若债务不可持续则进行债务处理 → 融资保证 → 项目审议与后续复核。\n\n## 输出练习\n\n用 90 秒英文回答：\n\n“Why are financing assurances necessary before an IMF-supported program can restore external viability?”\n\n必须使用 balance-of-payments gap、debt sustainability analysis、financing assurances、debt relief envelope、good faith、debt transparency 和 market access。\n\n参考开头：\n\n“Financing assurances matter because a policy program cannot succeed if a balance-of-payments gap remains unfilled. When debt is unsustainable, the analysis must also identify a credible debt-relief envelope and a process for securing creditor support.”\n\n再用 60 秒英文提出反方解释：更快的重组为何不一定更公平，以及过度透明在谈判阶段可能带来什么成本。本材料用于金融英语与主权债务研究，不构成投资或法律建议。"
+    },
     {
       "id": "briefing-2026-11-30",
       "kind": "briefing",
