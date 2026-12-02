@@ -1,7 +1,93 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T09:00:00+08:00",
+  "updatedAt": "2026-12-02T09:00:00+08:00",
   "entries": [
+    {
+      "id": "briefing-2026-12-02",
+      "kind": "briefing",
+      "title": "今日事实简报：美国职位流动、MTX 债务融资收购与 Bitcoin 矿场迁移",
+      "category": "每日财经简报",
+      "date": "2026-12-02",
+      "summary": "基于 12 月 1 日 JOLTS 与 SEC 文件，区分职位空缺存量和招聘流量、MTX 收购价与担保债务融资，以及 American Bitcoin 最高对价、条件付款和矿机迁移风险。",
+      "tags": [
+        "宏观",
+        "BLS",
+        "JOLTS",
+        "职位空缺",
+        "招聘",
+        "股票",
+        "Minerals Technologies",
+        "Clariant",
+        "并购",
+        "Term Loan B",
+        "Crypto",
+        "American Bitcoin",
+        "Hut 8",
+        "Bitcoin Mining",
+        "相关方交易"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "updatedAt": "2026-12-02T09:00:00+08:00",
+      "sources": [
+        {
+          "title": "U.S. Bureau of Labor Statistics：Job Openings and Labor Turnover — October 2026（released 1 December 2026）",
+          "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm"
+        },
+        {
+          "title": "Minerals Technologies / SEC Form 8-K：Clariant Adsorbents Purchase Agreement and Debt Commitment（filed 1 December 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/891014/000114036126046200/ef20086763_8-k.htm"
+        },
+        {
+          "title": "Minerals Technologies / SEC Exhibit 99.1：Proposed $957 Million Adsorbents Acquisition（30 November 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/891014/000114036126046200/ef20086763_ex99-1.htm"
+        },
+        {
+          "title": "American Bitcoin / SEC Form 8-K：Master Buyout Agreement and Exclusivity Termination（filed 1 December 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-20261127.htm"
+        },
+        {
+          "title": "American Bitcoin / SEC Exhibit 99.1：Site Interests Transaction with Hut 8（1 December 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-ex99_1.htm"
+        }
+      ],
+      "body": "## 更新时间\n\n北京时间 2026 年 12 月 2 日 09:00。以下只整理截至该时点已经发布的官方资料，不含实时行情、买卖建议或 Linna 的个人观点。宏观数据为美国劳工统计局 12 月 1 日发布的 10 月 JOLTS；股票和 Crypto 均依据 12 月 1 日可查的 SEC 文件及其附件。\n\n## 宏观：职位空缺回升，但招聘与离职没有同步加速\n\n美国劳工统计局 JOLTS 显示，10 月最后一个工作日的职位空缺为 770 万，空缺率 4.6%；招聘为 540 万、招聘率 3.4%；总离职为 520 万，其中主动离职 330 万、裁员和解雇 160 万。BLS 将这些主要指标描述为“变化不大”。\n\n行业分项中，金融和保险业职位空缺增加 16.2 万，联邦政府增加 2.8 万；州和地方政府（不含教育）减少 6.9 万。9 月职位空缺被上修 0.2 万至 750 万，招聘被上修 6.7 万至 550 万，总离职被上修 8.1 万至 540 万，说明高频劳动力数据仍会随补充样本修订。\n\n支持解释是总职位空缺较上月增加且同比多 56.9 万，就业需求没有出现广泛坍塌；反方解释是招聘、主动离职与裁员均未明显加速，可能更像岗位“挂着但成交慢”，并不等于劳动力市场重新过热。职位空缺是月末存量，招聘和离职是全月流量，不能直接把三者当作同一口径比较。后续应结合 12 月 4 日非农、失业人数、平均工时与工资增速验证。\n\n## 股票：MTX 拟以 9.565 亿美元收购吸附剂业务，融资承诺不等于低杠杆\n\nMinerals Technologies（MTX）12 月 1 日 Form 8-K 显示，公司同意以 9.565 亿美元收购 Clariant 的全球吸附剂业务，价格仍会按交割时净营运资本和净债务调整。标的约有 1,700 名员工、25 个运营场址和超过 80 座矿山，产品覆盖食用油与可再生燃料净化、铸造和干燥剂等市场。\n\n公司计划用现金和债务融资，并已获得摩根大通承诺提供本金 9.8 亿美元、期限七年的优先担保增量 Term Loan B。获得融资不是 MTX 完成交割义务的条件；若特定情形导致交易终止，MTX 可能需支付 3,200 万美元反向终止费。交易预计在 2027 年下半年完成，仍取决于监管批准和其他交割条件。\n\n卖方 Clariant 披露的交易企业价值约相当于标的 LTM 2026 年第三季度调整前 EBITDA 的 12.7 倍。这个倍数来自卖方材料，不能替代买方在交割后的收购会计、协同和资本成本测算。\n\n支持解释是标的扩大矿产储备与高增长吸附剂业务，可形成产品和地区协同；反方解释是以接近交易价的新增担保债务融资，会提高利息、再融资和整合风险，且法国业务仍涉及单独的工会咨询与卖出期权安排。后续应核对交割前净债务、最终贷款利差、杠杆目标、协同成本和商誉。\n\n## Crypto：American Bitcoin 把场址权利换成分期付款，但条件金额不是现金到账\n\nAmerican Bitcoin 12 月 1 日 Form 8-K 显示，其子公司与多数股东 Hut 8 的多家子公司签订 Master Buyout Agreement，涉及 Vega、Medicine Hat、Drumheller 和 Salt Creek 四个矿场。交易最高对价约 4.607 亿美元：约 2,500 万美元不取决于场址迁出，另有最高 2,500 万美元在迁出后支付，约 4.107 亿美元则在各场址迁出后分 36 个月支付。\n\n服务提供方可以但没有义务发出 Removal Notice。American Bitcoin 收到通知后须自费、尽最大合理努力在 30 天内完成设备搬迁，最迟通常不超过 45 天。Hut 8 已就约 14.9 EH/s 发出迁出通知；公司预计相关对价约 2.434 亿美元，包括约 1,400 万美元前期款以及其后 36 个月每月约 640 万美元的付款。\n\n公司将继续拥有约 28.1 EH/s 的矿机，并在现有安排下继续运营约 10.1 EH/s；同时终止对 Hut 8 的独家托管与运营服务约束，可寻找其他电力和托管场址。交易由独立董事特别委员会审议，但 Hut 8 仍是多数股东，相关方关系和付款履约能力仍是核心风险。\n\n支持解释是分期合同现金流可部分替代减半周期后的可变挖矿收益，并释放重新部署矿机的选择权；反方解释是大部分对价取决于 Hut 8 何时发出迁出通知、是否履约，以及 American Bitcoin 能否在很短时间内找到更优电力。最高 4.607 亿美元不能当作当前现金或已锁定利润。后续应跟踪实际迁出、矿机停机时间、搬迁资本开支、替代电价、Hut 8 应收账款质量和 BTC 产量变化。\n\n本简报仅作事实核验与研究线索，不构成投资建议。"
+    },
+    {
+      "id": "lesson-2026-12-02-ai-credit-inclusion",
+      "kind": "lesson",
+      "title": "英文金融视频：AI 信贷如何扩大覆盖，又不削弱消费者保护？",
+      "category": "金融英语、AI 与银行风控",
+      "date": "2026-12-02",
+      "summary": "学习美联储关于负责任创新与金融包容的官方预录视频，用 alternative data、creditworthiness、risk-based oversight、model governance 与 material risk 拆解 AI 信贷承保。",
+      "tags": [
+        "金融英语",
+        "Federal Reserve",
+        "Artificial Intelligence",
+        "Financial Inclusion",
+        "Credit Underwriting",
+        "Alternative Data",
+        "Model Risk",
+        "Bank Supervision"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "videoUrl": "https://www.federalreserve.gov/newsevents/speech/bowman20260714a.htm",
+      "duration": "美联储官方预录视频与完整讲稿；页面未显示可稳定核验的总时长；建议学习 25 分钟",
+      "sources": [
+        {
+          "title": "Federal Reserve Board：Responsible Innovation and Financial Inclusion（pre-recorded video and transcript, 14 July 2026）",
+          "url": "https://www.federalreserve.gov/newsevents/speech/bowman20260714a.htm"
+        },
+        {
+          "title": "Financial Stability Board：Sound Practices for Responsible Adoption of Artificial Intelligence — Consultation Report（June 2026）",
+          "url": "https://www.fsb.org/2026/06/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-consultation-report"
+        }
+      ],
+      "body": "## 材料核验\n\n本课使用美联储副主席 Michelle W. Bowman 2026 年 7 月 14 日的官方预录英文视频与全文 “Responsible Innovation and Financial Inclusion”。官方页面明确标记为 via pre-recorded video，并提供可访问视频控制与完整讲稿；页面未显示可稳定核验的总时长，因此不编造分钟数或逐秒时间戳。\n\n演讲讨论银行如何用创新和 AI 扩大金融服务与信贷覆盖，以及监管者、银行管理层和现有风险管理框架各自的责任。演讲者注明观点为个人观点，不必然代表美联储其他成员。本材料不代表 Linna 已完成观看或认同演讲内容。\n\n## 中文知识说明\n\nFinancial inclusion 不只是“让更多人开户”，还包括让低收入、信用记录不足或传统评分难覆盖的人获得有用、可负担且持续的支付、储蓄和信贷服务。判断创新是否真的包容，要看成本、拒绝率、产品适配和后续违约，而不是只看申请入口变多。\n\nAlternative data 指传统征信报告之外、与还款能力相关的数据，例如现金流和交易记录。它可能帮助没有足够信用历史但有稳定现金流的人建立 creditworthiness；但数据代表性不足、代理变量歧视、隐私和解释义务也可能带来合规风险。\n\nBowman 区分监管者与银行管理层的角色：监管者应明确预期、保持透明并关注实质性风险；何时、如何采用技术仍由银行管理层决定。银行不能把“监管支持创新”理解成监管者为模型效果背书。\n\nRisk-based oversight 意味着监督强度与用例风险匹配。用 AI 整理内部文件和直接决定客户信贷的后果不同，后者涉及公平信贷、模型治理、可解释性、申诉和人工复核，因此需要更严格控制。\n\n现有 risk-management framework 可以作为起点，但要针对具体 AI 用例增加数据质量、漂移监控、第三方风险、偏差测试和责任归属。反方解释是过度原则化可能让银行不知道什么才算合规，而过度细化的一刀切规则又可能让小银行无力承担固定成本，反而降低竞争和金融包容。\n\n## 核心词汇\n\n- financial inclusion：金融包容，让更多人获得可负担金融服务。\n- underserved consumer：服务不足的消费者。\n- underbanked：虽有银行账户但仍缺乏充分服务的人群。\n- alternative data：替代数据，传统征信以外的信用信息。\n- creditworthiness：信用状况或偿债能力。\n- credit underwriting：信贷承保与审批评估。\n- risk appetite：风险偏好与可承受风险边界。\n- material risk：可能造成实质影响的风险。\n- supervisory expectation：监管检查与监督预期。\n- regulatory clarity：监管清晰度。\n- calibrated oversight：按风险程度校准的监督。\n- model governance：模型治理。\n- data drift：数据分布随时间变化。\n- disparate impact：规则表面中立但对特定群体造成差异影响。\n- human review：人工复核。\n- appropriate guardrails：适当的保护边界。\n\n## 地道表达\n\n- expand access to affordable financial services：扩大可负担金融服务的可及性。\n- reach low- and moderate-income consumers：覆盖中低收入消费者。\n- refine the assessment of creditworthiness：改进对信用状况的评估。\n- tailor controls to the risks of each use case：针对每个用例的风险配置控制。\n- apply an appropriately calibrated supervisory touch：采用适当校准的监管力度。\n- leverage existing risk-management frameworks：利用现有风险管理框架。\n- focus supervision on material risks：把监督重点放在实质性风险上。\n- avoid one-size-fits-all requirements：避免一刀切要求。\n- innovate within appropriate guardrails：在适当保护边界内创新。\n- keep pace with technological change：跟上技术变化。\n\n## 精听方法\n\n第一遍只记录演讲的三段逻辑：financial inclusion、regulator’s role、responsible AI adoption。\n\n第二遍区分四个主体：消费者、银行管理层、监管者和第三方模型供应商。分别写出他们能决定什么、应承担什么责任。\n\n第三遍把一个 AI 信贷用例拆成数据输入、信用判断、客户通知、申诉与持续监控，并为每一步写一个 material risk 和一个 guardrail。\n\n## 输出练习\n\n用 90 秒英文回答：\n\n“How can AI expand access to credit without weakening consumer protection?”\n\n必须使用 financial inclusion、alternative data、creditworthiness、risk-based oversight、model governance、material risk、human review 和 guardrails。\n\n参考开头：\n\n“AI can support financial inclusion by using alternative data to assess borrowers with limited credit histories. But broader access is sustainable only when model governance, fair-lending controls and human review are matched to the material risks of the underwriting use case.”\n\n再用 60 秒英文提出反方解释：为什么更严格的 AI 规则可能反而使小银行和服务不足人群处于劣势，以及怎样用分层监督降低这一成本。本材料用于金融英语与银行风控学习，不构成贷款、法律或投资建议。"
+    },
     {
       "id": "briefing-2026-12-01",
       "kind": "briefing",
