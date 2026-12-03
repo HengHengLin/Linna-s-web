@@ -1,7 +1,87 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T09:00:00+08:00",
+  "updatedAt": "2026-12-03T09:00:00+08:00",
   "entries": [
+    {
+      "id": "briefing-2026-12-03",
+      "kind": "briefing",
+      "title": "今日事实简报：美国地区工资、AES 现金并购与 HODL 基准场所变更",
+      "category": "每日财经简报",
+      "date": "2026-12-03",
+      "summary": "基于 BLS 12 月 2 日 QCEW 与 SEC 文件，区分全国工资均值和地区结构、AES 每股 15 美元现金对价与 stub dividend，以及 HODL 基准交易场所变化和底层托管变化。",
+      "tags": [
+        "宏观",
+        "BLS",
+        "QCEW",
+        "就业",
+        "工资",
+        "股票",
+        "AES",
+        "现金并购",
+        "停牌",
+        "退市",
+        "公司行动",
+        "Crypto",
+        "VanEck Bitcoin ETF",
+        "HODL",
+        "Benchmark",
+        "MarketVector"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "updatedAt": "2026-12-03T09:00:00+08:00",
+      "sources": [
+        {
+          "title": "U.S. Bureau of Labor Statistics：County Employment and Wages — Second Quarter 2026（released 2 December 2026）",
+          "url": "https://www.bls.gov/news.release/cewqtr.nr0.htm"
+        },
+        {
+          "title": "The AES Corporation / SEC Form 8-K：Merger Closing, Cash Consideration, Stub Dividend and Delisting（filed 2 December 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/ef20086798_8k.htm"
+        },
+        {
+          "title": "VanEck Bitcoin ETF / SEC Form 8-K：MarketVector Bitcoin Benchmark Rate Venue Change（filed 1 December 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1838028/000183802826000011/hodl-20261130.htm"
+        }
+      ],
+      "body": "## 更新时间\n\n北京时间 2026 年 12 月 3 日 09:00。以下只整理截至该时点已发布的官方资料，不含实时行情、买卖建议或 Linna 的个人观点。宏观资料为美国劳工统计局 12 月 2 日发布的 2026 年第二季度 QCEW；股票资料为 AES 同日提交的并购交割文件；Crypto 资料为 VanEck Bitcoin ETF 12 月 1 日提交的基准指数变更文件。\n\n## 宏观：全国工资增长掩盖了明显的地区和行业分化\n\n美国劳工统计局 QCEW 显示，2025 年 6 月至 2026 年 6 月，全国就业人数增至 1.573 亿，同比增长 0.5%。在 376 个最大县中，214 个就业增加；第二季度全国平均周薪升至 1,500 美元，同比增长 4.5%，354 个大县的平均周薪同比上升。\n\n分化比全国均值更值得关注。俄亥俄州 Licking County 就业增幅最高，为 4.5%，其中专业承包商增加 1,500 个岗位、同比增长 49.2%。华盛顿特区就业降幅最大，为 4.1%，主要由合并政府部门减少 23,968 个岗位、同比下降 10.3%推动。\n\nSanta Clara County 平均周薪同比增长 19.8%，制造业平均周薪增加 2,308 美元、同比增长 38.2%，是主要贡献。纽约县就业增长 1.7%，其中金融活动增加 10,572 个岗位；Miami-Dade 在十大县中周薪增幅最高，为 7.0%。\n\n支持解释是工资在绝大多数大县上涨，就业总量仍正增长，劳动力收入没有普遍恶化；反方解释是全国就业只增长 0.5%，而 Santa Clara 等高增速可能受奖金、股权薪酬、行业构成和基数影响。QCEW 覆盖面广但滞后，本次就业数据截至 6 月、工资数据为第二季度，不能当作 12 月实时信号。后续应与 12 月 4 日非农、地方裁员和行业工时交叉验证。\n\n## 股票：AES 现金并购交割后停牌，15 美元对价与 stub dividend 是两笔权利\n\nAES 12 月 2 日 Form 8-K 显示，其与 Global Infrastructure Partners 和 EQT Infrastructure VI 相关投资工具的并购已经交割。每股符合条件的普通股被注销并转换为收取 15.00 美元现金、无利息的权利。\n\nAES 董事会此前在 11 月 17 日宣布一笔以并购完成为条件的 stub period dividend，每股 0.06369 美元，登记日为 12 月 1 日、支付日为 12 月 7 日。该股息与 15 美元并购对价来源和资格判断不同，不能简单合并为“每股 15.06369 美元且所有交割持有人都自动获得”。\n\nAES 已要求 NYSE 提交 Form 25。普通股在 12 月 2 日开盘前暂停交易，退市将在 Form 25 提交后 10 天生效；公司随后计划提交 Form 15，终止或暂停相应公开报告义务。符合条件的股东在生效时不再拥有股东权利，只保留收取并购对价的合同权利。\n\n支持解释是全现金交割消除了交易价格继续波动的不确定性；反方解释是记录日、结算在途、异议股东、受限股和期权各有不同处理，股票代币或券商不能只按停牌时持仓粗略分配。后续应核对 Form 25 提交时间、过户代理付款、record-date entitlement、失败交割和代币端快照映射。\n\n## Crypto：HODL 更换一个基准交易场所，不等于更换托管人或持仓资产\n\nVanEck Bitcoin ETF 的 8-K 显示，自 2026 年 11 月 30 日起，MarketVector Indexes GmbH 将 MarketVector Bitcoin Benchmark Rate 的成分交易平台由 OKX 替换为 Bybit。变更后五个平台为 Coinbase、Crypto.com、Gemini、Kraken 和 Bybit。\n\n这项变化发生在指数价格来源层。ETF 的净值、申赎参考或其他计算可能使用该基准，但文件没有说明 ETF 更换比特币托管人、出售持仓或改变投资目标，因此不能把“指数纳入 Bybit”写成“基金把资产转到 Bybit”。\n\n支持解释是替换交易场所可改善可用性、代表性或方法合规；反方解释是引入新的场所会改变跨交易所价差、流动性时段和异常价格对基准的影响。单份 8-K 没有解释替换原因，也没有列出权重、数据清洗或故障回退，因此不能推断新组合一定更稳健。\n\n对 RWA 和股票代币运营的启示是：基准成分变更属于定价基础设施事件，不一定触发底层资产公司行动，却可能影响 NAV、风控阈值、异常价处理和客户披露。后续应核对 MarketVector 方法文件、场所资格标准、权重与离群值规则，以及 HODL 招募说明书是否同步更新。\n\n本简报仅作事实核验与研究线索，不构成投资建议。"
+    },
+    {
+      "id": "lesson-2026-12-03-agentic-payments",
+      "kind": "lesson",
+      "title": "英文金融视频：AI Agent 代表企业付款前，需要哪些授权与风控？",
+      "category": "金融英语、AI Agent 与支付",
+      "date": "2026-12-03",
+      "summary": "学习美联储关于 AI agents 与支付的官方视频，用 agent-assisted、agent-delegated、payment routing、purposeful friction、liability 与 interoperable standards 拆解自主支付。",
+      "tags": [
+        "金融英语",
+        "Federal Reserve",
+        "AI Agents",
+        "Agentic Commerce",
+        "Payments",
+        "Cross-border Payments",
+        "Authentication",
+        "Fraud",
+        "Interoperability"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "videoUrl": "https://www.federalreserve.gov/newsevents/speech/waller20260928a.htm",
+      "duration": "美联储官方视频与完整英文讲稿；页面未显示可稳定核验的总时长；建议学习 30 分钟",
+      "sources": [
+        {
+          "title": "Federal Reserve Board：Payments in the Age of AI Agents（video and transcript, 29 September 2026）",
+          "url": "https://www.federalreserve.gov/newsevents/speech/waller20260928a.htm"
+        },
+        {
+          "title": "Federal Reserve Board：Payments Innovation Roundtable — Agentic Commerce（26 May 2026）",
+          "url": "https://www.federalreserve.gov/paymentsystems/files/payments-innovation-roundtable-meeting-20260526.pdf"
+        }
+      ],
+      "body": "## 材料核验\n\n本课使用美联储理事 Christopher J. Waller 2026 年 9 月 29 日在 Sibos 2026 的官方英文视频与完整讲稿 “Payments in the Age of AI Agents”。美联储页面提供 Watch Live 视频链接和全文，但未显示可稳定核验的总时长，因此不编造分钟数或逐秒时间戳。\n\n演讲区分 agent-assisted 与 agent-delegated commerce，讨论跨境支付路由、制裁与反洗钱筛查、网络安全、机器间小额支付、授权、责任和欺诈。本材料不代表 Linna 已完成观看或认同演讲者观点。\n\n## 中文知识说明\n\nAI agent 不只是聊天界面，而是能规划并执行多步骤任务的系统。当它可以调用商品目录、身份、支付凭证和 API 时，就可能从“给建议”走向“代表用户下单和付款”。\n\nAgent-assisted 模式下，AI 主要负责搜索、比较和推荐，用户仍作出购买决定并亲自付款。Agent-delegated 模式下，用户预先授予预算、品类、商户或时间范围内的权限，agent 可以自主完成交易。后者效率更高，但错误购买、越权和争议责任更复杂。\n\n跨境支付不仅是把钱从 A 转到 B，还要同时优化路径、费用、速度、可靠性、换汇时点、流动性和合规筛查。AI agent 可在约束条件下搜索更优路由，但模型输出不能替代确定性的制裁名单匹配、实时异常检测和最终授权控制。\n\nPurposeful friction 指为降低风险而有意保留的摩擦，例如高金额二次确认、敏感商户白名单、动态限额和人工复核。支付体验不能只追求“一键完成”，因为 agent 的便利性会同时放大执行速度和错误规模。\n\nAgentic commerce 的核心不是模型会不会推荐，而是 identity、consent、credentials、liability 和 audit trail 是否能跨商户、agent 和支付网络传递。谁授权、授权了什么、agent 实际做了什么，必须可验证和可追溯。\n\n反方解释是过多认证和确认会让 agent 失去自动化价值；封闭平台可以更快建立统一控制，但可能造成垂直垄断和商户锁定。开放、可互操作标准有利于竞争，却会增加跨系统责任分配和安全边界设计难度。\n\n## 核心词汇\n\n- agentic commerce：由 AI agent 参与或自主完成的商业交易。\n- agent-assisted model：AI 辅助、用户最终决策的模式。\n- agent-delegated model：用户授权 AI 自主执行的模式。\n- payment routing：支付路径选择。\n- sanctions screening：制裁名单筛查。\n- false-positive alert：误报预警。\n- anomaly detection：异常检测。\n- payment credential：支付凭证。\n- pre-funded virtual card：预先充值的虚拟卡。\n- guardrail：限制 agent 行为的保护规则。\n- purposeful friction：有意设置的安全摩擦。\n- authentication：身份或授权认证。\n- liability allocation：责任分配。\n- audit trail：审计轨迹。\n- interoperable standard：可跨平台使用的互操作标准。\n- open-loop payment network：允许多方参与的开放式支付网络。\n\n## 地道表达\n\n- transact autonomously on a user’s behalf：代表用户自主交易。\n- balance cost, speed and reliability：平衡成本、速度和可靠性。\n- net offsetting payment flows：轧差相反方向的支付流。\n- grant an agent limited payment authority：授予 agent 有限支付权限。\n- operate within predefined constraints：在预设约束内运行。\n- prove that an agent is authorized to pay：证明 agent 获得付款授权。\n- preserve purposeful friction for high-risk actions：为高风险操作保留有意摩擦。\n- recalibrate fraud models for agent behavior：针对 agent 行为重新校准反欺诈模型。\n- carry identity and consent across the payment stack：在支付技术栈中传递身份与同意。\n- clarify who is on the hook：明确谁承担责任。\n- level the playing field for smaller merchants：为小商户创造更公平的竞争条件。\n\n## 精听方法\n\n第一遍只记录演讲的两大部分：cross-border payments 与 agentic commerce。\n\n第二遍画出 agent-assisted 和 agent-delegated 的权限边界，并分别写出谁发起、谁确认、谁付款、谁承担错误责任。\n\n第三遍把一笔跨境 B2B 采购拆成搜索、议价、换汇、合规筛查、付款、对账六步，为每一步设计一个 guardrail 和一条 audit trail 证据。\n\n## 输出练习\n\n用 90 秒英文回答：\n\n“What controls are necessary before an AI agent can make payments on behalf of a business?”\n\n必须使用 agent-delegated、payment credentials、predefined constraints、purposeful friction、authentication、liability、audit trail 和 interoperable standards。\n\n参考开头：\n\n“An agent-delegated payment system needs more than a spending limit. It must bind payment credentials to explicit authority, preserve purposeful friction for high-risk actions and create an audit trail that shows what the buyer intended and what the agent actually did.”\n\n再用 60 秒英文提出反方解释：为什么封闭式 agent 支付系统可能更安全、更快落地，以及它会给竞争、商户选择和互操作性带来什么代价。本材料用于金融英语与支付产品学习，不构成支付、法律或投资建议。"
+    },
     {
       "id": "briefing-2026-12-02",
       "kind": "briefing",
