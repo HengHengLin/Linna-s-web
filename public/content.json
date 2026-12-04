@@ -1,7 +1,123 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T09:00:00+08:00",
+  "updatedAt": "2026-12-04T09:00:00+08:00",
   "entries": [
+    {
+      "id": "briefing-2026-12-04",
+      "kind": "briefing",
+      "title": "今日事实简报：美国县域 GDP、Hershey 功能零食并购与零售衍生品保护",
+      "category": "每日财经简报",
+      "date": "2026-12-04",
+      "summary": "基于 BEA、Hershey SEC 文件与 CFTC 12 月 3 日提案，区分县域年度增长、并购对价与协同预期，以及面向零售衍生品的拟议规则和 Crypto 适用边界。",
+      "tags": [
+        "宏观",
+        "BEA",
+        "县域 GDP",
+        "个人收入",
+        "股票",
+        "Hershey",
+        "HSY",
+        "并购",
+        "功能零食",
+        "Crypto",
+        "CFTC",
+        "零售衍生品",
+        "直接清算",
+        "客户保护"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "updatedAt": "2026-12-04T09:00:00+08:00",
+      "sources": [
+        {
+          "title": "U.S. Bureau of Economic Analysis：GDP by County and Personal Income by County, 2025（released 2 December 2026）",
+          "url": "https://www.bea.gov/news/2026/gdp-county-and-personal-income-county-2025"
+        },
+        {
+          "title": "The Hershey Company / SEC Exhibit 99.1：Intent to Acquire BUILT Brands（filed 3 December 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/exhibit991-wonkapressrelea.htm"
+        },
+        {
+          "title": "U.S. Commodity Futures Trading Commission：Proposed Rule to Better Protect Retail Market Participants（3 December 2026）",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26"
+        }
+      ],
+      "body": "## 更新时间\n\n北京时间 2026 年 12 月 4 日 09:00。以下只整理截至该时点可核验的官方资料，不含实时行情、买卖建议或 Linna 的个人观点。宏观资料为 BEA 12 月 2 日发布的 2025 年县域数据；股票资料为 Hershey 12 月 3 日提交的并购公告；Crypto 部分以 CFTC 同日公布的零售衍生品拟议规则为基础。\n\n## 宏观：县域 GDP 普遍增长，但极端百分比不等于可复制的经济动能\n\nBEA 显示，2025 年美国 3,115 个县级地区中，实际 GDP 在 2,131 个上升、947 个下降、37 个基本不变。增幅从内华达州 Esmeralda County 的 127.2% 到堪萨斯州 Haskell County 的下降 32.4%，而经济体量从纽约县的 8,736 亿美元到 Issaquena County 的 1,440 万美元不等。\n\n个人收入覆盖面更广：3,087 个县上升、28 个下降。大型县中，San Mateo County 实际 GDP 增长 12.5%，Prince George’s County 下降 1.2%；个人收入增幅则从 Pinal County 的 8.5% 到 Polk County 的 2.8%。\n\n支持解释是实际 GDP 上升县占多数、个人收入几乎普遍增长，说明 2025 年地区经济并非广泛收缩。反方解释是小县百分比容易受单一项目、矿产、农业或低基数放大，而且 BEA 同时修订了历史数据。县域年度数据适合研究结构分化，不能替代 2026 年 12 月的实时增长判断。\n\n## 股票：Hershey 用现金和或有对价买增长，协同仍是待兑现假设\n\nHershey 12 月 3 日宣布签署协议收购 BUILT Brands，基础现金对价为 28 亿美元，另有最高 4 亿美元或有对价；公司估计税务利益现值约 5 亿美元，因此把交易价值表述为扣除该税务利益后约 23 亿美元。BUILT 预计 2026 年净销售额约 5 亿美元、同比增长约 17%，约 15% 销售来自 DTC 与电商。\n\nHershey 计划以手头现金及短期借款融资，长期融资方案尚未确定；公司称不预期信用评级变化，并计划在交割后 24 个月内回到目标杠杆水平。交易预计 2027 年第一季度完成，仍需监管批准和其他惯常条件。公司预计交割后第一年增厚 reported 和 adjusted EPS，但这属于管理层前瞻性判断，不是已实现结果。\n\n支持解释是 BUILT 的蛋白棒、配方和自有制造可补足 Hershey 的功能零食组合，Hershey 的渠道可能扩大其渗透率。反方解释是 28 亿美元基础对价约为目标公司预计销售额的 5.6 倍，且原料、整合、渠道迁移、或有付款与融资成本可能侵蚀协同。后续应核对最终交割、债务期限、实际税务利益、品牌增长和 24 个月去杠杆路径。\n\n## Crypto：CFTC 的新提案针对零售衍生品，不等同于现行 Crypto 交易规则已经改变\n\nCFTC 12 月 3 日发布拟议规则，拟对接受非期货佣金商作为清算会员、并直接为其清算交易的衍生品清算组织增加要求；同时拟为指定合约市场、清算组织和掉期执行设施的营销与激励计划建立客户保护标准，并修改 Part 39 以加强清算会员财产保护。意见期为提案刊登于 Federal Register 后 60 天。\n\n这项提案以商品衍生品零售参与者为对象，文本并未宣布所有现货 Crypto 平台、代币或 DeFi 协议立即适用同一套规则。对 Crypto 衍生品和 24/7 市场的相关性在于，直接清算、低面额产品、营销奖励和客户财产隔离同样是其产品设计问题；但具体覆盖范围仍要看最终规则、注册身份和产品法律分类。\n\n支持解释是直接接入和小额合约扩大参与面后，需要更清晰的营销、激励和资产保护边界。反方解释是新增要求可能提高合规成本、削弱低成本直接清算的效率，而且提案尚未生效。后续应跟踪 Federal Register 正文、评论、最终规则和对 DCM、DCO、SEF 各自义务的拆分。\n\n本简报仅作事实核验与研究线索，不构成投资建议。"
+    },
+    {
+      "id": "lesson-2026-12-04-ai-inequality",
+      "kind": "lesson",
+      "title": "英文金融视频：AI 提升生产率时，收益会流向劳动还是资本？",
+      "category": "金融英语、AI 经济学与财富分配",
+      "date": "2026-12-04",
+      "summary": "学习美联储关于 AI 与不平等的官方视频，用 labor share、capital-biased innovation、market concentration、labor substitution 与 augmentation 分析技术收益如何分配。",
+      "tags": [
+        "金融英语",
+        "Federal Reserve",
+        "AI",
+        "Inequality",
+        "Labor Share",
+        "Capital Income",
+        "Market Concentration",
+        "Productivity"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "videoUrl": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm",
+      "duration": "美联储官方视频与完整英文讲稿；页面未显示可稳定核验的总时长；建议学习 30 分钟",
+      "sources": [
+        {
+          "title": "Federal Reserve Board：American Inequality and the Future of AI（video and transcript, 12 November 2026）",
+          "url": "https://www.federalreserve.gov/newsevents/speech/barr20261112a.htm"
+        }
+      ],
+      "body": "## 材料核验\n\n本课使用美联储理事 Michael S. Barr 2026 年 11 月 12 日在 Yale University 的官方英文演讲 “American Inequality and the Future of AI”。美联储页面提供 Watch Live 视频链接与完整英文讲稿，但未显示可稳定核验的总时长，因此不编造分钟数或逐秒时间戳。\n\n演讲结合 2025 Survey of Consumer Finances 与劳动收入份额，讨论 AI 是替代还是增强劳动、市场集中度以及收益可能在劳动和资本之间如何分配。本材料不代表 Linna 已完成观看，也不代表 Linna 或美联储整体认同演讲者的判断。\n\n## 中文知识说明\n\n判断 AI 的经济价值，不能只看生产率是否上升，还要看新增价值由谁获得。Labor share of income 是国民收入中流向工资与薪酬的部分；capital share 则对应利润、利息、股息和其他资本回报。生产率提高与劳动收入同步上升，和生产率提高但利润集中在少数企业，是两种完全不同的分配结果。\n\nCapital-biased innovation 指技术更偏向提高资本回报或替代劳动。AI 需要算力、数据和模型投入，可能强化规模经济，使大型平台率先获得收益；但若小模型和通用工具足够便宜，AI 也可能让中小企业获得过去负担不起的能力。\n\nLabor substitution 是 AI 替代任务或岗位；labor augmentation 是 AI 提高人的效率。可标准化、有明确规则、结果容易衡量的任务更容易被替代，而需要判断、协作、关系、创造力或难以量化结果的任务更可能被增强。岗位不是一个任务，不能从某个环节可自动化直接推断整个职业消失。\n\nMarket concentration 决定议价权和收益分配。如果数据、算力和分发形成强护城河，领先公司可能获得更高 markup 和资本回报；如果竞争充分、工具价格下降，收益可能通过更低价格、更高工资和新企业扩散。\n\n反方解释是较低的劳动份额并不自动等于劳动者绝对收入下降，资本深化也可能让企业扩张并增加就业。演讲本身承认 AI 采用仍有限，未来是替代还是增强、集中还是普惠，都需要用工资、岗位、利润率、企业进入率和生产率数据验证。\n\n## 核心词汇\n\n- labor share of income：国民收入中的劳动报酬份额。\n- capital income：利息、股息、资本利得与企业利润等资本收入。\n- wealth concentration：财富集中度。\n- business equity：企业权益或企业所有权资产。\n- capital-biased innovation：更有利于资本回报的技术创新。\n- labor substitution：技术对劳动任务的替代。\n- labor augmentation：技术对劳动能力的增强。\n- market concentration：市场集中度。\n- bargaining power：议价能力。\n- economies of scale and scope：规模经济与范围经济。\n- frontier AI lab：前沿 AI 实验室。\n- productivity gain：生产率提升。\n- worker displacement：劳动者被替代或岗位迁移。\n- broadly shared gains：被广泛分享的收益。\n\n## 地道表达\n\n- widen the gap between labor and capital：扩大劳动与资本之间的差距。\n- shift income from wages to profits：把收入从工资端转向利润端。\n- complement rather than replace workers：增强劳动者而不是替代他们。\n- capture the lion’s share of returns：获得绝大部分回报。\n- lower the cost of access to technology：降低技术使用成本。\n- reinforce market concentration：强化市场集中。\n- translate productivity gains into higher wages：把生产率提升转化为更高工资。\n- equip workers for newly created roles：让劳动者具备承担新岗位的能力。\n- separate task automation from job displacement：区分任务自动化与岗位替代。\n- watch how the gains are distributed：观察收益如何分配。\n\n## 精听方法\n\n第一遍只记录 Barr 的主线：现有不平等、劳动与资本份额、AI 的两种未来。\n\n第二遍建立两列：substitution 与 augmentation。把演讲中的任务特征、企业行为和劳动市场结果分别归类。\n\n第三遍用一家 AI 软件公司做因果链：AI 投入怎样影响成本、产量、就业、工资、利润率和估值，并为每个环节写出一个可验证指标。\n\n## 输出练习\n\n用 90 秒英文回答：\n\n“Under what conditions will AI productivity gains be broadly shared rather than captured mainly by capital owners?”\n\n必须使用 labor share、capital-biased innovation、labor augmentation、market concentration、bargaining power、productivity gains 和 broadly shared。\n\n参考开头：\n\n“AI productivity gains will not be broadly shared automatically. The outcome depends on whether AI augments workers, whether competition limits market concentration, and whether bargaining institutions translate higher productivity into wages rather than only profits.”\n\n再用 60 秒英文提出反方解释：为什么劳动份额下降仍可能伴随就业和实际工资增长，以及需要哪些数据才能区分“资本深化带来共同增长”和“收益只向少数资产所有者集中”。本材料用于金融英语与经济研究，不构成投资建议。"
+    },
+    {
+      "id": "topic-2026-12-04-research-candidates",
+      "kind": "topic",
+      "title": "研究选题候选：医疗 AI 生命周期、商业空间站需求、场外量价与 DeFi 数据口径",
+      "category": "研究选题",
+      "date": "2026-12-04",
+      "summary": "四个可核验候选题，覆盖 AI×医疗、商业航天、威科夫与碎片化成交量、Crypto/DeFi；每题列出研究价值、核心问题、证据和反方解释。",
+      "tags": [
+        "研究选题",
+        "AI 医疗",
+        "FDA",
+        "商业航天",
+        "NASA",
+        "威科夫",
+        "量价分析",
+        "FINRA",
+        "Crypto",
+        "DeFi",
+        "BIS"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "sources": [
+        {
+          "title": "FDA：Artificial Intelligence-Enabled Medical Devices（updated 2026; over 1,600 authorized devices as of September 2026）",
+          "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
+        },
+        {
+          "title": "NASA：Seeks U.S. Industry Plans for Commercial Space Stations（9 October 2026）",
+          "url": "https://www.nasa.gov/news-release/nasa-seeks-us-industry-plans-for-commercial-space-stations/"
+        },
+        {
+          "title": "FINRA Developer Center：Catalog of Equity Transparency Datasets",
+          "url": "https://developer.finra.org/catalog"
+        },
+        {
+          "title": "CFTC：24/7 Trading Roundtable Participants and Agenda（1 December 2026）",
+          "url": "https://www.cftc.gov/PressRoom/PressReleases/9332-26"
+        }
+      ],
+      "body": "## 本期说明\n\n固定锚点为北京时间 2026 年 10 月 10 日。本期日期 2026 年 12 月 4 日距锚点 55 天，是非负 5 的整数倍；现有非演示 topic 尚未包含本期，因此仅补这一期候选。以下都是待 Linna 选择的研究问题，不是已批准研究文章、个人观点或买卖建议。\n\n## 1. 医疗 AI 的护城河会从模型准确率转向全生命周期证据吗？\n\n研究价值：FDA 表示截至 2026 年 9 月已授权超过 1,600 个 AI-enabled medical devices，并把开发、验证、部署、监测、维护与修改纳入 total product life cycle。设备数量增加后，单次获批不再足以解释商业质量，真实世界监测、PCCP、医院工作流与责任边界可能成为更稀缺的能力。\n\n核心问题：什么类型的医疗 AI 能凭借数据闭环、临床整合和变更管理持续提高效果，而不是在获批后迅速同质化？应比较 510(k)、De Novo、PMA 路径、适应证、报销、部署成本、模型漂移、召回和真实世界表现。\n\n现有证据：FDA 明确按 intended use 与技术特征采用风险导向监管，并列出 PCCP、生命周期管理和透明度资源。反方解释：授权数量的增长可能主要反映影像类产品和标签识别改善，不代表医院采用、临床结局或商业收入同步增长；公开列表也不是完整总体。\n\n## 2. 商业空间站的关键约束是技术认证，还是 NASA 之外的付费需求？\n\n研究价值：NASA 已发布商业低轨空间站最终 RFP，提案截止 2026 年 12 月 8 日，计划采用 firm-fixed-price、多获奖者 IDIQ 合同，并在早期开发后通过 task order 继续竞争。这把行业从概念展示推进到合同、认证和资本共担阶段。\n\n核心问题：在 ISS 退役过渡中，NASA 购买量能否支持多个平台，还是只有能够发展制药、材料、国家安全、旅游与国际客户的运营商可持续？需要拆解认证里程碑、运输依赖、在轨利用率、客户集中、资本开支和 NASA 任务订单。\n\n现有证据：NASA 强调企业应有可信计划、技术执行与自有投资，并明确商业站要同时提供目的地和运输服务。反方解释：多家早期获奖不等于多家最终存活，固定价合同可能把延期和成本超支风险转给承包商；非 NASA 需求目前仍可能更多是意向而非长期合同。\n\n## 3. 用 FINRA 场外数据重做威科夫量价：吸筹信号有多少只是交易场所迁移？\n\n研究价值：FINRA 数据目录提供 NMS 股票的 ATS blocks、OTC non-ATS 月度数据、每周 ATS/firm 汇总、Reg SHO 日度卖空量与 consolidated short interest。若只看交易所 K 线总量，暗池、内部化和大宗成交可能把“放量吸筹/派发”解释成市场行为，却忽略成交发生在哪类场所。\n\n核心问题：在价格横盘、放量、波动收窄和突破前，ATS block share、OTC share、短卖量与报告延迟能否提高对 accumulation/distribution 的区分？应建立按证券和周频对齐的数据集，控制回购、指数调仓、期权做市、财报和公司行动，并做无前瞻回测。\n\n现有证据：FINRA 明确区分 ATS、OTC non-ATS、block、short-sale volume 和 short interest 口径，说明“成交量”不是单一来源。反方解释：聚合场所数据缺少投资者身份和买卖方向，短卖量也不等于净空头；任何有效性都可能来自规模、流动性或事件因子，而非威科夫阶段本身。\n\n## 4. 24/7 衍生品交易：延长交易时段，还是重构清算与运营体系？\n\n研究价值：CFTC 将于 12 月 15 日召开 24/7 trading roundtable，议题明确包括周末交易、tokenization、margin、基础设施、人员配置和 operational readiness，并分别讨论哪些资产适合 24/7、清算风险管理和市场结构。Crypto 已证明连续交易可以实现，但把传统期货、商品和 RWA 衍生品延长到全时段，不只是把撮合系统保持在线。\n\n核心问题：不同资产的现货参考价格、保证金补缴、银行支付、托管和人工处置在周末是否可用？应比较 Crypto、利率、能源、农产品与事件合约的价格源和交割约束，设计周末流动性折扣、动态 margin、default waterfall、值班与系统降级方案。\n\n现有证据：CFTC 把 asset readiness、24/7 clearing risk 和 market structure 分成三个讨论环节，参与者覆盖传统商品、交易所、清算机构、做市商、Coinbase、Circle、Backpack 与 Robinhood。反方解释：参与者名单和议题不代表监管已经批准 24/7，也不证明所有资产有足够周末流动性；更长交易时段可能只是把风险分散到更薄的盘口，并提高运营成本和故障暴露。\n## 下一步\n\n若 Linna 选定其中一题，再进入真实研究文章流程：先定义决策问题与证伪条件，补齐原始数据和可复现方法，区分事实、推断、假设与观点，并在发布前由 Linna 明确确认。"
+    },
     {
       "id": "briefing-2026-12-03",
       "kind": "briefing",
