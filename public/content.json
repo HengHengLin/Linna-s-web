@@ -1,7 +1,86 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T09:00:00+08:00",
+  "updatedAt": "2026-12-08T09:00:00+08:00",
   "entries": [
+    {
+      "id": "briefing-2026-12-08",
+      "kind": "briefing",
+      "title": "今日事实简报：消费信贷分化、onsemi 收购 Ferric 与 ETH 财库集中度",
+      "category": "每日财经简报",
+      "date": "2026-12-08",
+      "summary": "基于美联储 G.19、onsemi SEC 收购文件与 BitMine SEC 附件，区分循环和非循环信贷、现金加 earnout 的并购结构，以及高度集中 ETH 财库的价格与质押风险。",
+      "tags": [
+        "宏观",
+        "Federal Reserve",
+        "G.19",
+        "消费者信贷",
+        "Revolving Credit",
+        "股票",
+        "onsemi",
+        "ON",
+        "Ferric",
+        "并购",
+        "Earnout",
+        "Crypto",
+        "BitMine",
+        "BMNR",
+        "ETH",
+        "Staking",
+        "财库策略",
+        "集中度"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "updatedAt": "2026-12-08T09:00:00+08:00",
+      "sources": [
+        {
+          "title": "Federal Reserve Board：Consumer Credit — G.19（released 7 December 2026）",
+          "url": "https://www.federalreserve.gov/releases/g19/current/"
+        },
+        {
+          "title": "ON Semiconductor / SEC Form 8-K：Completion of Ferric Acquisition（filed 7 December 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/ef20087028_8k.htm"
+        },
+        {
+          "title": "BitMine Immersion Technologies / SEC Exhibit 99.1：ETH Holdings and Staking Update（filed 7 December 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/ex99-1.htm"
+        }
+      ],
+      "body": "## 更新时间\n\n北京时间 2026 年 12 月 8 日 09:00。以下只整理截至该时点已经发布的官方资料，不含实时行情、买卖建议或 Linna 的个人观点。宏观资料为美联储 12 月 7 日发布的 10 月消费者信贷数据；股票资料为 onsemi 12 月 7 日提交的 8-K；Crypto 资料为 BitMine 向 SEC 提交、截至 12 月 6 日的公司新闻稿。不同资料的统计时点不同，不能把它们当成同一时刻的市场快照。\n\n## 宏观：10 月消费者信贷小幅增长，循环信贷转为收缩\n\n美联储 G.19 显示，经季节调整后，美国消费者信贷总额在 2026 年 10 月按年率增长 1.4%；其中 revolving credit 按年率下降 2.6%，nonrevolving credit 增长 2.8%。作为对照，9 月总额、循环信贷和非循环信贷的年化增速分别为 6.0%、13.4% 和 3.4%；8 月分别为 1.7%、-4.6% 和 3.9%。\n\n循环信贷通常包括信用卡等可循环额度；非循环信贷包括汽车贷款、学生贷款等分期信贷。10 月的分化说明当月循环信贷余额走弱，而非循环信贷仍增长，但这些是单月、经季调并年化的变化率，波动会被放大。\n\n支持解释是循环信贷转负可能与家庭减少信用卡借款、消费放缓或银行收紧额度有关。反方解释是还款时点、季节调整、消费从信用卡转向其他支付方式，以及高收入家庭使用现金，都可能造成相同结果；非循环信贷增长也不等于整体资产负债表健康。后续应结合实际余额、可支配收入、零售销售、拖欠率、核销率和银行贷款标准。\n\n## 股票：onsemi 完成 Ferric 收购，最高或再支付 1.75 亿美元或有对价\n\nON Semiconductor Corporation 的 8-K 披露，公司于 2026 年 12 月 7 日完成收购 Ferric, Inc.，交割时支付约 6 亿美元现金，并可能依据特定收入里程碑再支付最高 1.75 亿美元或有对价。\n\n这份 8-K 确认了交易完成、现金对价和 earnout 上限，但没有在正文中披露 Ferric 的业务描述、融资方式、收入与利润、协同目标、整合成本或各项收入里程碑。因而不能仅凭该文件推断收购将增厚利润，也不能把最高或有对价直接视为已经发生的成本。\n\n支持解释是以收入里程碑绑定一部分价格，可以让卖方获得上行，同时把部分支付与交割后的商业表现挂钩。反方解释是 revenue-based earnout 可能激励追求收入而非利润；6 亿美元前期现金支出、整合执行和未披露的盈利能力都会影响实际回报。后续应核对收购协议、融资和现金流、采购价分摊、无形资产摊销、Ferric 的客户与收入集中度，以及公司后续业绩指引。\n\n## Crypto：BitMine 披露持有约 610 万枚 ETH，资产组合高度依赖 ETH 价格\n\nBitMine Immersion Technologies 在向 SEC 提交的新闻稿中称，截至 2026 年 12 月 6 日美国东部时间 16:00，公司持有 6,101,827 枚 ETH、216 枚 BTC，以及 3.59 亿美元现金与可交易证券。文件以 Coinbase 报价每枚 ETH 1,451 美元计算，并另列对 Beast Industries 的 1.80 亿美元投资、对 Eightco Holdings 的 5,500 万美元投资，以及按成本计 5,100 万美元的其他所谓 “moonshots”。公司称上述 crypto、现金与可交易证券及这些投资合计约 95 亿美元。\n\n公司还称，其 ETH 约占文件所引用 1.223 亿枚 ETH 总供应量的 4.99%；其中 5,227,037 枚已质押。按公司给出的持仓数计算，已质押部分约占其 ETH 的 85.7%。公司称此前一周新增购入 8,623 枚 ETH。\n\n这些数字来自公司新闻稿而非独立审计，且 95 亿美元总额对 ETH 报价高度敏感。支持解释是大规模持仓与质押可以在 ETH 上涨和验证者收益稳定时提高资产价值与收益。反方解释是集中度、价格下跌、托管、智能合约或验证者运行、slashing、提款与流动性、监管变化，以及用股权或债务继续融资，都可能放大风险。文件中的未来质押收入预测、量子安全和 PQAI 叙事属于管理层前瞻性判断，不是已经实现的事实。后续应核对链上地址、托管证明、质押奖励净额、退出队列、负债、流通股和每股净资产变化。\n\n本简报仅作事实核验与研究线索，不构成投资建议。"
+    },
+    {
+      "id": "lesson-2026-12-08-low-hire-low-fire",
+      "kind": "lesson",
+      "title": "英文金融视频：就业稳定为什么不一定代表劳动力市场健康？",
+      "category": "金融英语、劳动力市场与货币政策",
+      "date": "2026-12-08",
+      "summary": "学习美联储关于“低招聘、低解雇”的官方视频，用 gross flows、net employment growth、labor market churn、job-finding rate 与 matching efficiency 区分就业稳定和市场健康。",
+      "tags": [
+        "金融英语",
+        "Federal Reserve",
+        "Labor Market",
+        "Low Hire Low Fire",
+        "Gross Flows",
+        "Net Employment",
+        "Labor Market Churn",
+        "Job-finding Rate",
+        "Matching Efficiency",
+        "Monetary Policy"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "videoUrl": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm",
+      "duration": "美联储官方视频、PDF 与完整英文讲稿；页面未显示可稳定核验的总时长；建议学习 30 分钟",
+      "sources": [
+        {
+          "title": "Federal Reserve Board：The Economic Outlook and Some Thoughts on Labor Market Dynamism（video and transcript, 10 November 2026）",
+          "url": "https://www.federalreserve.gov/newsevents/speech/waller20261110a.htm"
+        }
+      ],
+      "body": "## 材料核验\n\n本课使用美联储理事 Christopher J. Waller 2026 年 11 月 10 日的官方英文演讲 “The Economic Outlook and Some Thoughts on Labor Market Dynamism”。美联储页面提供 Watch Live 视频、PDF 与完整英文讲稿，但没有显示可稳定核验的总时长，因此不编造分钟数或逐秒时间戳。\n\n演讲把当前劳动力市场概括为 “low hire, low fire”：企业较少招聘，也较少解雇。页面明确注明观点属于演讲者本人，不必然代表 FOMC 或美联储理事会整体；本课只用于金融英语和经济分析，也不代表 Linna 已观看、完成练习或认同其政策判断。\n\n## 中文知识说明\n\n判断就业市场时，stock 与 flow 要分开。employment level、unemployment rate 和 payroll growth 是某一时点或一段时间的净结果；hires、quits、layoffs 和 separations 则是推动净结果的总流量。净就业变化很小，不等于劳动力市场没有发生大量人员移动。\n\nWaller 举例称，9 月超过 500 万人离开工作，同时超过 500 万人被雇用，而净就业只增加约 6 万。这个例子说明 gross flows 可以远大于 net change。只看新增非农，可能看不到工人与企业之间持续发生的重新匹配。\n\n“Low hire, low fire” 可以让失业率暂时稳定，却不一定代表市场健康。对在职者而言，低解雇意味着工作较稳定；对失业者、应届毕业生和首次进入劳动力市场的人而言，低招聘会降低 job-finding rate，并可能拉长 unemployment duration。\n\nLabor market churn 指工人在企业、行业和岗位之间流动。流动并非天然有害：如果工人转向更适合其技能的岗位，matching efficiency、生产率、实际工资和企业利润都可能改善。反过来，流动过少可能让低生产率匹配持续存在，也减少职业早期的学习和晋升机会。\n\n演讲讨论了多种可能解释，包括人口老龄化、受教育时间延长、经济与政策不确定性、AI、关税、移民变化，以及疫情后跳槽潮的消退。这些解释不是已经证明的单一因果关系。研究时需要把人口结构、行业需求、工资、职位空缺、招聘率和企业调查放在一起核验。\n\n对货币政策而言，低招聘与低解雇构成两面风险。支持宽松的解释是求职困难和长期失业上升可能意味着劳动力需求偏弱；反方解释是低流动也可能来自供给、人口或偏好变化，单靠降息未必能恢复匹配效率，而且还要同时考虑通胀。\n\n## 核心词汇\n\n- low hire, low fire：低招聘、低解雇的劳动力市场状态。\n- labor market dynamism：劳动力市场的流动性与重新配置活力。\n- gross flows：招聘、离职和解雇等总流量。\n- net employment growth：招聘与离职抵消后的净就业增长。\n- labor market churn：工人在岗位和企业之间的流动。\n- job-finding rate：失业者在一定时期内找到工作的概率。\n- unemployment duration：失业持续时间。\n- long-term unemployment：长期失业。\n- labor force entrant：新进入劳动力市场的人。\n- matching efficiency：工人与岗位实现合适匹配的效率。\n- quits rate：劳动者主动离职率。\n- layoffs and discharges：裁员与解雇。\n- worker reallocation：劳动者在企业或行业间的重新配置。\n- real wage growth：扣除通胀后的实际工资增长。\n- labor demand：企业对劳动投入的需求。\n- monetary policy transmission：货币政策向就业、融资与需求的传导。\n\n## 地道表达\n\n- look beneath the net change：深入净变化之下观察结构。\n- mask large gross flows：掩盖规模很大的总流量。\n- remain employed but feel stuck：仍有工作却感到缺少流动机会。\n- find it harder to get a foot in the door：更难获得进入职场的第一份机会。\n- lengthen spells of unemployment：延长失业期。\n- improve the quality of worker-firm matches：提高工人与企业匹配的质量。\n- move to a better-paying job：转向薪酬更高的岗位。\n- weigh on productivity growth：拖累生产率增长。\n- reflect both supply and demand factors：同时反映供给与需求因素。\n- draw a distinction between stability and health：区分稳定与健康。\n- assess the balance of risks：评估风险的平衡。\n- respond to a weakening labor market：应对走弱的劳动力市场。\n\n## 三遍精听\n\n第一遍只记录演讲的核心对比：low hire、low fire、stable、healthy。不要暂停，先判断演讲者为什么认为“稳定”可能产生误导。\n\n第二遍建立流量表：hires、quits、layoffs、separations、net employment growth。用演讲中的 500 万、500 万和 6 万三个数量说明 gross 与 net 的差别。\n\n第三遍画传导链：low hiring → lower job-finding rate → longer unemployment duration → weaker bargaining and matching → productivity and wage effects。再写出人口老龄化、AI 或不确定性三种替代解释，标注各自需要什么数据验证。\n\n## 输出练习\n\n用 90 秒英文回答：\n\n“Why can a stable unemployment rate coexist with an unhealthy labor market?”\n\n必须使用 low hire, low fire、gross flows、net employment growth、job-finding rate、unemployment duration、matching efficiency 与 labor market churn。\n\n参考开头：\n\n“A stable unemployment rate can hide a low-hire, low-fire labor market. Net employment growth may look calm even when gross flows are large, while a weak job-finding rate makes it difficult for new entrants and unemployed workers to move into jobs.”\n\n再用 60 秒英文提出反方解释：为什么人口结构、教育或疫情后的正常化也可能降低流动，而不一定意味着周期性衰退；最后说明你会用哪些数据改变判断。本材料不构成投资建议。"
+    },
     {
       "id": "briefing-2026-12-07",
       "kind": "briefing",
