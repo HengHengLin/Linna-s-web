@@ -4,10 +4,10 @@
   "currency": "USD",
   "status": "ok",
   "error": null,
-  "lastAttemptAt": "2026-12-08T13:25:10.467Z",
-  "lastSuccessAt": "2026-12-08T13:25:10.467Z",
-  "dataAsOf": "2026-12-04",
-  "providerModifiedAt": "2026-12-04T22:00:00Z",
+  "lastAttemptAt": "2026-12-09T15:04:25.598Z",
+  "lastSuccessAt": "2026-12-09T15:04:25.598Z",
+  "dataAsOf": "2026-12-08",
+  "providerModifiedAt": "2026-12-08T22:00:00Z",
   "source": {
     "url": "https://www.tftc.io/bitcoin-etf-flows",
     "dataUrl": "https://www.tftc.io/bitcoin-etf-flows/data.json",
@@ -20,7 +20,7 @@
     "excludedHolidayRows": 16,
     "notes": "第三方汇总；逐基金历史可能有缺口，供应商不追溯修订已存逐基金拆分。总额包含首批十只之外的基金。",
     "incompleteDates": [],
-    "expectedSessions": 728
+    "expectedSessions": 730
   },
   "rows": [
     {
@@ -13899,417 +13899,49 @@
         "IBIT": -528353760,
         "MSBT": 3454311.75
       }
+    },
+    {
+      "date": "2026-12-07",
+      "netFlowUsd": 213878751.425,
+      "btcCloseUsd": 47714,
+      "totalNetAssetsUsd": 55452370763.03984,
+      "perEtfUsd": {
+        "BTC": 0,
+        "ARKB": 29981378.700000003,
+        "BITB": 0,
+        "BRRR": 0,
+        "BTCO": 0,
+        "BTCW": 0,
+        "EZBC": 0,
+        "FBTC": 340384905.175,
+        "GBTC": 0,
+        "HODL": 3364100,
+        "IBIT": -119613600,
+        "MSBT": -40238032.449999996
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "netFlowUsd": 418131502.25,
+      "btcCloseUsd": null,
+      "totalNetAssetsUsd": 55863269118.43868,
+      "perEtfUsd": {
+        "BTC": -3145800,
+        "ARKB": 0,
+        "BITB": -1808882.95,
+        "BRRR": 0,
+        "BTCO": 0,
+        "BTCW": 0,
+        "EZBC": 0,
+        "FBTC": 298192435.2,
+        "GBTC": -10969530,
+        "HODL": 0,
+        "IBIT": 135863280,
+        "MSBT": 0
+      }
     }
   ],
   "revisions": [
-    {
-      "checkedAt": "2026-11-05T09:37:36.346Z",
-      "added": 0,
-      "revisedFields": 336,
-      "changes": [
-        {
-          "date": "2026-03-26",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-03-27",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-03-30",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-03-31",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-01",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-02",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-06",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-07",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-08",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-09",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-10",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-13",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-14",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-15",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-16",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-17",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-20",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-21",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-22",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-23",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-24",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-27",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-28",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-29",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-04-30",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-01",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-04",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-05",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-06",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-07",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-08",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-11",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-12",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-13",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-14",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-15",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-18",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-19",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-20",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-21",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-22",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-26",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-27",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-28",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-05-29",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-01",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-02",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-03",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-04",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-05",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-08",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-09",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-10",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-11",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-12",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-15",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-16",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-17",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-18",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-22",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-23",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-24",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-25",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-26",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-29",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-06-30",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-01",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-02",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-06",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-07",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-08",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-09",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-10",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-13",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-14",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-15",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-16",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-17",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-20",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-21",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-22",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-23",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-24",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-07-29",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-08-06",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-08-10",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-08-11",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-08-19",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-08-20",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-08-25",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-08-27",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-09-02",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-09-03",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-09-15",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-09-16",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-09-23",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-09-28",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-10-02",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-10-22",
-          "field": "netFlowUsd"
-        },
-        {
-          "date": "2026-11-03",
-          "field": "netFlowUsd"
-        }
-      ],
-      "truncated": true
-    },
     {
       "checkedAt": "2026-11-05T18:07:35.253Z",
       "added": 1,
@@ -14439,6 +14071,13 @@
     {
       "checkedAt": "2026-12-05T10:54:25.396Z",
       "added": 1,
+      "revisedFields": 0,
+      "changes": [],
+      "truncated": false
+    },
+    {
+      "checkedAt": "2026-12-09T15:04:25.598Z",
+      "added": 2,
       "revisedFields": 0,
       "changes": [],
       "truncated": false
