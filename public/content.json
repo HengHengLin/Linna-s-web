@@ -1,7 +1,151 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T09:00:00+08:00",
+  "updatedAt": "2026-12-09T09:00:00+08:00",
   "entries": [
+    {
+      "id": "briefing-2026-12-09",
+      "kind": "briefing",
+      "title": "今日事实简报：生产率上修、ALXO 股权融资与 Crypto 经纪商资本规则",
+      "category": "每日财经简报",
+      "date": "2026-12-09",
+      "summary": "基于 BLS 生产率修订、ALX Oncology SEC 融资文件与 SEC Crypto 经纪商提案，区分单季生产率、普通股加预融资权证的稀释，以及拟议资本和客户保护规则。",
+      "tags": [
+        "宏观",
+        "BLS",
+        "劳动生产率",
+        "单位劳动成本",
+        "劳动份额",
+        "股票",
+        "ALX Oncology",
+        "ALXO",
+        "生物科技",
+        "股权融资",
+        "Pre-funded Warrants",
+        "稀释",
+        "Crypto",
+        "SEC",
+        "Broker-dealer",
+        "Tokenized Securities",
+        "Net Capital",
+        "Custody"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "updatedAt": "2026-12-09T09:00:00+08:00",
+      "sources": [
+        {
+          "title": "U.S. Bureau of Labor Statistics：Productivity and Costs, Third Quarter 2026 Revised（8 December 2026）",
+          "url": "https://www.bls.gov/news.release/prod2.htm"
+        },
+        {
+          "title": "ALX Oncology / SEC Form 8-K：Common Stock and Pre-Funded Warrant Offering（filed 8 December 2026）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1810182/000119312526491031/d696484d8k.htm"
+        },
+        {
+          "title": "U.S. SEC：Proposed Broker-Dealer Financial Responsibility Requirements for Crypto Assets（8 December 2026）",
+          "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+        }
+      ],
+      "body": "## 更新时间\n\n北京时间 2026 年 12 月 9 日 09:00。以下只整理截至该时点已经发布的官方资料，不含实时行情、买卖建议或 Linna 的个人观点。宏观资料为美国劳工统计局 12 月 8 日发布的第三季度生产率修订值；股票资料为 ALX Oncology 12 月 8 日提交的 8-K；Crypto 资料为 SEC 12 月 8 日公布的拟议规则。数据和提案的适用时点不同，不能拼成同一时刻的市场信号。\n\n## 宏观：第三季度生产率上修，但制造业与劳动收入分配并不同步\n\n美国劳工统计局公布，2026 年第三季度非农商业部门劳动生产率按季调年率增长 4.9%，为 2020 年第三季度以来最高；实际产出增长 4.9%，工时不变。同比看，生产率增长 2.4%。单位劳动成本按季调年率下降 2.0%，因为小时薪酬增长 2.8%，低于生产率增幅；过去四个季度单位劳动成本仍增长 1.8%。\n\n这次修订幅度较大：非农商业生产率初值为 3.6%，现上修至 4.9%；单位劳动成本从初值下修 1.3 个百分点，变为下降 2.0%。同时，制造业生产率按年率下降 0.5%，单位劳动成本上升 4.1%，说明总量改善并非所有行业同步。\n\nBLS 还报告，第三季度实际小时薪酬按季调年率增长 1.0%，同比增长 0.7%；劳动份额为 52.7%，是该序列自 1947 年开始以来最低。支持解释是生产率上升可以在工资增速不变时缓解单位成本压力，并提高潜在增长。反方解释是单季年化值和修订容易放大波动，行业差异明显，而且低劳动份额意味着生产率收益未必立刻转化为劳动者收入。后续应跟踪四季度数据、企业利润、行业生产率、工时、实际工资和劳动份额修订。\n\n## 股票：ALX Oncology 以普通股和预融资权证募集约 6,500 万美元\n\nALX Oncology Holdings（NASDAQ: ALXO）的 8-K 披露，公司于 12 月 8 日签署承销协议，拟出售 13,222,375 股普通股，发行价每股 1.43 美元；同时出售可购买 32,254,722 股普通股的 pre-funded warrants，每份发行价 1.429 美元。两类证券均由公司发行。\n\n公司预计，在扣除承销折扣、佣金和其他费用前，募集总额约 6,500 万美元，且不包括未来行使预融资权证的金额。交易预计于 12 月 9 日完成，但仍取决于惯常交割条件。每份预融资权证的行权价为每股 0.001 美元，可自发行后行使直至全部行使；持有人适用 4.99%或 9.99%的实益所有权上限，并可按条款调整但不超过 19.99%。\n\n支持解释是融资可以增加研发型生物科技公司的现金缓冲，并把部分投资者的经济敞口放在预融资权证中。反方解释是普通股和权证合计对应 45,477,097 股潜在新增股份，可能显著稀释现有股东；6,500 万美元是扣费前金额，且文件没有在正文中证明资金能带来临床成功。后续应核对交割结果、净募集额、现金消耗、研发里程碑、现有流通股和完全摊薄股数。\n\n## Crypto：SEC 提议把经纪商资本与客户保护规则扩展到代币化证券和非证券型加密资产\n\nSEC 于 12 月 8 日提出修订经纪交易商的净资本、客户保护、账簿记录、报告、通知和季度资产盘点规则，说明这些要求如何适用于 tokenized securities 和 non-security crypto assets；同时拟新增一项专门针对经纪商托管客户非证券型加密资产的客户保护规则。\n\n提案还涉及支付型稳定币、代币化证券和非证券型加密资产的净资本 haircut，及客户资产托管、相关资金、记录和运营要求。公众意见期将在提案刊登于 Federal Register 后开放 60 天。\n\n支持解释是统一资本、隔离、记录和盘点要求，可能降低经纪商进入代币化证券与 Crypto 托管业务时的规则不确定性。反方解释是这仍是 proposed rule，并非已生效规则；最终范围、折扣、钱包控制、链上结算、第三方托管和运营成本可能改变商业可行性，也不能据此推断所有 DeFi 活动都可由经纪商承接。后续应跟踪正式提案正文、公众意见、最终规则、生效日期和经纪商实施方案。\n\n本简报仅作事实核验与研究线索，不构成投资、法律或合规建议。"
+    },
+    {
+      "id": "lesson-2026-12-09-productivity-scenarios",
+      "kind": "lesson",
+      "title": "英文金融视频：AI 生产率跃升为何不等于就业立即改善？",
+      "category": "金融英语、生产率与技术投资",
+      "date": "2026-12-09",
+      "summary": "学习美联储关于技术、生产率与就业的官方视频，用 general-purpose technology、nonrival ideas、technology diffusion、labor displacement 与 scenario analysis 区分增长情景和正式预测。",
+      "tags": [
+        "金融英语",
+        "Federal Reserve",
+        "AI",
+        "Productivity",
+        "General-purpose Technology",
+        "Nonrival Ideas",
+        "Technology Diffusion",
+        "Labor Displacement",
+        "Potential Output",
+        "Scenario Analysis"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "videoUrl": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
+      "duration": "美联储官方视频、PDF 与完整英文讲稿；页面未显示可稳定核验的总时长；建议学习 30 分钟",
+      "sources": [
+        {
+          "title": "Federal Reserve Board：Opening Remarks at the Productivity and Jobs Task Force Conference（video and transcript, 16 November 2026）",
+          "url": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm"
+        }
+      ],
+      "body": "## 材料核验\n\n本课使用美联储主席 Kevin Warsh 2026 年 11 月 16 日在 Productivity and Jobs Task Force Conference 的官方英文开幕演讲。美联储页面提供 Watch Live 视频、PDF 与完整英文讲稿，但页面没有显示可稳定核验的总时长，因此不编造分钟数或逐秒时间戳。\n\n演讲围绕通用技术、创意生产率、劳动生产率、就业替代和政策情景展开。演讲者多次强调所列情景是 illustrative scenarios，不是 forecasts；本课也不代表 Linna 已观看、完成练习或认同其政策判断。\n\n## 中文知识说明\n\nLabor productivity 通常指每小时产出，即 real output 除以 hours worked。它可以因为工人技能提高、资本深化、流程改善或技术创新而上升。Total factor productivity 更接近在劳动和资本投入之外，由组织、知识与技术带来的效率变化，两者不能混用。\n\nGeneral-purpose technology 是能扩散到很多行业、并催生大量互补创新的基础技术。电力、内燃机和计算机都是经典例子。演讲把所谓 super intelligence 放进这一框架，核心问题不是模型参数本身，而是它能否改变创意生成、企业流程和资本配置。\n\nIdeas are nonrival 表示一个人使用某个想法，并不会阻止他人同时使用。研发发现可能很贵，但复制和应用的边际成本很低，因此知识扩散可能产生 increasing returns。反方是落地仍需要算力、数据、能源、人才和组织改造，技术可复制不等于经济收益会立即普及。\n\nProductivity paradox 描述新技术投入快速增加，但宏观生产率暂时没有同步加速的现象。原因可能是测量滞后、学习曲线、互补投资不足、旧流程尚未重构，或资本开支集中在少数企业。投资者不能把高 capex 自动等同于高 future cash flow。\n\n演讲给出三类情景：技术提高生产率并广泛分享收益；GDP 增长但自动化与劳动力摩擦推高失业；以及大规模资本投入后回报不及预期，估值重定价并拖累投资与就业。情景分析的价值在于预先列出传导链和观察指标，而不是给一个伪精确预测。\n\n对货币政策而言，生产率提升可能提高潜在产出，使经济在较快增长下仍保持较低通胀；但技术扩散的速度、工资分配和需求反应都不确定。若就业替代快于岗位再创造，失业和消费可能转弱；若财富效应和投资热潮更强，需求也可能先上升。\n\n## 核心词汇\n\n- labor productivity：单位工时产生的实际产出。\n- total factor productivity：不能由劳动和资本数量直接解释的效率变化。\n- general-purpose technology：可跨行业扩散并催生互补创新的通用技术。\n- nonrival idea：多人可以同时使用、不会因共享而耗尽的想法。\n- marginal cost：多生产或多提供一单位的增量成本。\n- increasing returns to scale：投入增加后，产出增幅更大的规模报酬递增。\n- research productivity：研发投入转化为新知识或突破的效率。\n- secular stagnation：长期增长、投资和需求偏弱的结构性停滞。\n- capital deepening：每名劳动者可使用的资本增加。\n- technology diffusion：技术在企业、行业和地区间扩散。\n- labor displacement：技术替代部分岗位或任务。\n- labor complementarity：技术增强劳动者能力并创造互补需求。\n- productivity paradox：技术投资增长而宏观生产率暂未同步提升。\n- potential output：在不引发持续通胀压力下可维持的产出水平。\n- scenario analysis：用多种条件路径评估不确定结果。\n- valuation repricing：预期变化引发资产估值重新定价。\n\n## 地道表达\n\n- raise living standards：提高生活水平。\n- supercharge idea generation：显著加速创意与知识生成。\n- deliver a productivity breakout：带来生产率结构性跃升。\n- automate the creation of ideas：把部分创意生成自动化。\n- complement rather than displace workers：增强劳动者，而不是替代劳动者。\n- diffuse across the economy：向整个经济扩散。\n- generate follow-on innovation：催生后续创新。\n- fall short of expected returns：未达到预期回报。\n- lead to a significant repricing：引发显著重定价。\n- push growth above its long-run average：把增长推至长期均值之上。\n- treat scenarios as a starting point：把情景当作分析起点。\n- separate an illustrative scenario from a forecast：区分示意情景与正式预测。\n\n## 三遍精听\n\n第一遍只记录四个模块：ideas、productivity、jobs、scenarios。判断演讲者是在描述事实、提出问题，还是给出条件情景。\n\n第二遍画两条传导链：AI → idea generation → productivity → potential output；AI capex → expected returns → valuation → investment and employment。为每个箭头写一个可观察指标。\n\n第三遍把三种情景放进同一张表，分别写出 GDP、失业、工资、资本开支和通胀的方向，并标注哪些只是推断、哪些需要后续数据验证。\n\n## 输出练习\n\n用 90 秒英文回答：\n\n“Why can a transformative technology raise productivity without immediately improving labor-market outcomes?”\n\n必须使用 general-purpose technology、nonrival ideas、technology diffusion、capital deepening、labor displacement、potential output 与 scenario analysis。\n\n参考开头：\n\n“A general-purpose technology can raise potential output by accelerating nonrival ideas and capital deepening. But technology diffusion takes time, and labor displacement may occur before firms redesign jobs and create complementary tasks.”\n\n再用 60 秒英文提出反方解释：为什么高资本开支、低边际成本和强市场估值仍可能没有转化为持久生产率；说明哪些数据会改变你的判断。本材料用于金融英语与宏观研究，不构成投资建议。"
+    },
+    {
+      "id": "topic-2026-12-09-research-candidates",
+      "kind": "topic",
+      "title": "研究选题候选：模型驱动制药、商业卫星平台、微观量价与 RWA 经纪商",
+      "category": "研究选题",
+      "date": "2026-12-09",
+      "summary": "四个可核验候选题，覆盖 AI×生物医疗、航空航天、威科夫与订单簿量价、Crypto/RWA；每题列出研究价值、核心问题、证据和反方解释。",
+      "tags": [
+        "研究选题",
+        "AI 生物医疗",
+        "MIDD",
+        "FDA",
+        "商业航天",
+        "NASA",
+        "Rocket Lab",
+        "Impulse Space",
+        "威科夫",
+        "量价分析",
+        "MIDAS",
+        "FINRA",
+        "Crypto",
+        "RWA",
+        "Tokenized Securities",
+        "Broker-dealer",
+        "SEC"
+      ],
+      "status": "curated",
+      "ownerViewpoint": false,
+      "sourceVerified": true,
+      "sources": [
+        {
+          "title": "FDA：M15 General Principles for Model-Informed Drug Development（final guidance, June 2026）",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/m15-general-principles-model-informed-drug-development"
+        },
+        {
+          "title": "FDA：Model-Informed Drug Development Paired Meeting Program（current program information, reviewed December 2026）",
+          "url": "https://www.fda.gov/drugs/development-resources/model-informed-drug-development-paired-meeting-program"
+        },
+        {
+          "title": "NASA：Selects First Vendors for Space Weather Constellation（8 December 2026）",
+          "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+        },
+        {
+          "title": "SEC：MIDAS Market Information Data Analytics System（methodology overview）",
+          "url": "https://www.sec.gov/securities-topics/market-structure-analytics/midas-market-information-data-analytics-system"
+        },
+        {
+          "title": "SEC：Summary Metrics by Exchange, January 2012–September 2026",
+          "url": "https://www.sec.gov/data-research/sec-markets-data/marketstructuredata-exchange"
+        },
+        {
+          "title": "FINRA：Short Sale Volume Daily Data User Guide",
+          "url": "https://www.finra.org/sites/default/files/2020-12/short-sale-volume-user-guide.pdf"
+        },
+        {
+          "title": "SEC：Broker-Dealer Financial Responsibility Rules for Tokenized Securities and Crypto Assets（proposed rule, 8 December 2026）",
+          "url": "https://www.sec.gov/rules-regulations/2026/12/s7-2026-41"
+        },
+        {
+          "title": "SEC Commissioner Mark T. Uyeda：Statement on Proposed Financial Responsibility Rules（8 December 2026）",
+          "url": "https://www.sec.gov/newsroom/speeches-statements/uyeda-statement-proposed-amendments-financial-responsibility-120726-statement-proposed-amendments-financial-responsibility-rules-broker-dealers"
+        }
+      ],
+      "body": "## 本期说明\n\n固定锚点为北京时间 2026 年 10 月 10 日。本期日期 2026 年 12 月 9 日距锚点 60 天，是非负 5 的整数倍；现有非演示 topic 尚未包含本期，因此仅补这一期候选。以下均为待 Linna 选择的研究问题，不是已批准研究文章、个人观点或买卖建议。\n\n## 1. AI 与模型驱动制药：真正的护城河是模型，还是可被监管接受的证据链？\n\n研究价值：FDA 于 2026 年 6 月发布 ICH M15 最终指南，为 model-informed drug development 的规划、模型评估、证据文件和监管沟通建立统一框架。FDA 的 paired meeting program 说明，MIDD 可以用于临床前与临床数据、剂量优化和试验效率，但每季度通常只接受 1–2 个成对会议申请，监管互动本身是稀缺资源。\n\n核心问题：AI/定量模型怎样从“生成候选”升级为能改变剂量、入组、终点或试验设计的决策工具？应比较 context of use、model influence、错误决策后果、外部验证、数据代表性、试验节省时间和成本，以及最终批准概率。\n\n现有证据：M15 要求按问题、使用场景、模型影响和错误后果评估证据；FDA 项目允许入选公司就具体开发计划与 CDER/CBER 进行初次及后续会议。反方解释：入选项目有严重选择偏差，失败模型和监管沟通通常不公开；模型改善预测不等于临床终点改善，AI 标签也可能只是传统药代动力学或统计模型的重新包装。\n\n## 2. 商业航天的“低成本科学任务”能否形成可复制的卫星平台经济？\n\n研究价值：NASA 12 月 8 日选择 Rocket Lab 与 Impulse Space参与重构后的 Geospace Dynamics Constellation。Rocket Lab 的任务估计成本为 3,100万至3,600万美元，Impulse Space 合同约1,400万美元；两家公司分别以 Photon 与 Mira 平台承载任务。公开价格为比较商业卫星平台、发射和任务运营经济性提供了少见锚点。\n\n核心问题：平台复用、标准化载荷接口和一体化发射运营能把单次科学任务的交付周期与成本降低多少？应拆解航天器、载荷集成、发射、地面运营、保险、延期与可选任务延长，并比较 fixed-price/IDIQ 与传统成本加成合同。\n\n现有证据：NASA 明确给出两项合同路径和金额，并称计划先发射 Sword、再扩展 Shield 星座；最终由哪家公司承担哪个部分仍待 2027 年初决定。反方解释：一次政府任务报价不等于商业毛利，合同范围、NASA 提供的仪器、可选项和风险承担并不完全可比；低价也可能由战略性报价、后续任务预期或供应商补贴形成。\n\n## 3. 用订单簿微观结构验证威科夫量价：放量突破究竟是成交确认，还是撤单与隐藏流动性造成的错觉？\n\n研究价值：SEC 的 MIDAS 可构造 trade-to-order、cancel-to-trade、odd-lot、hidden volume 等指标；按交易所汇总的数据覆盖 2012 年至 2026 年 9 月。FINRA 日度卖空量还提供 symbol、trade facility、short volume 与 total volume。它们可以把传统 K 线“价量关系”拆成真实成交、订单提交、撤单、隐藏成交和场外报告。\n\n核心问题：在 accumulation、spring、markup、distribution 与 breakdown 等候选阶段中，哪些微观结构指标能提高后续收益或假突破识别？应预注册规则，按市值和流动性分层，控制财报、指数调仓、回购和波动率，并使用滚动样本外回测。\n\n现有证据：MIDAS 明确说明其订单簿和成交数据可用于研究闪崩、长期趋势与交易订单比；SEC 按交易所数据包含 hidden 和 odd-lot 指标，FINRA 卖空量可通过 API 获取。反方解释：撤单不等于操纵，卖空成交量不等于净空头或 short interest；公开聚合数据缺少投资者身份与完整买卖方向，若有效性只来自规模、流动性或事件因子，就不能归功于威科夫阶段。\n\n## 4. RWA 经纪商模式：资本折扣、客户资产隔离和链上盘点会如何重写单位经济模型？\n\n研究价值：SEC 12 月 8 日提案拟把 net capital、customer protection、books and records、reporting、notification 和 quarterly asset count 延伸至代币化证券和非证券型加密资产，并新增非证券型 Crypto 客户保护规则。对股票代币、稳定币结算和经纪商托管而言，真正的商业约束可能从“能否上链”转向资本占用、资产控制和持续对账。\n\n核心问题：不同资产 haircut、客户资金隔离、私钥控制、链上与法定账簿一致性、第三方托管、24/7 交易和季度盘点如何影响每用户资本成本、运营成本与可扩展性？应把 broker-dealer、发行人、transfer agent、custodian、交易场所和 DeFi 流动池的责任逐层映射。\n\n现有证据：提案页面确认文件号 S7-2026-41，公众意见期为 Federal Register 刊登后 60 天；委员声明强调资本、客户保护、记录和分布式账本运营要求的适用问题。反方解释：这是拟议规则而非最终规则，具体 haircut 与实施条件仍可能改变；更清晰的监管可能吸引传统机构，也可能因资本和托管成本压缩小型平台利润，且无法直接覆盖无中介 DeFi。\n\n## 下一步\n\n若 Linna 选定其中一题，再进入真实研究文章流程：先定义决策问题与证伪条件，补齐原始数据和可复现方法，区分事实、推断、假设与观点，并在发布前由 Linna 明确确认。"
+    },
     {
       "id": "briefing-2026-12-08",
       "kind": "briefing",
