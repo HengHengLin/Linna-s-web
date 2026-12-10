@@ -4,10 +4,10 @@
   "currency": "USD",
   "status": "ok",
   "error": null,
-  "lastAttemptAt": "2026-12-09T15:04:25.598Z",
-  "lastSuccessAt": "2026-12-09T15:04:25.598Z",
-  "dataAsOf": "2026-12-08",
-  "providerModifiedAt": "2026-12-08T22:00:00Z",
+  "lastAttemptAt": "2026-12-10T16:58:17.759Z",
+  "lastSuccessAt": "2026-12-10T16:58:17.759Z",
+  "dataAsOf": "2026-12-09",
+  "providerModifiedAt": "2026-12-09T22:00:00Z",
   "source": {
     "url": "https://www.tftc.io/bitcoin-etf-flows",
     "dataUrl": "https://www.tftc.io/bitcoin-etf-flows/data.json",
@@ -20,7 +20,7 @@
     "excludedHolidayRows": 16,
     "notes": "第三方汇总；逐基金历史可能有缺口，供应商不追溯修订已存逐基金拆分。总额包含首批十只之外的基金。",
     "incompleteDates": [],
-    "expectedSessions": 730
+    "expectedSessions": 731
   },
   "rows": [
     {
@@ -13923,7 +13923,7 @@
     {
       "date": "2026-12-08",
       "netFlowUsd": 418131502.25,
-      "btcCloseUsd": null,
+      "btcCloseUsd": 47461,
       "totalNetAssetsUsd": 55863269118.43868,
       "perEtfUsd": {
         "BTC": -3145800,
@@ -13939,16 +13939,29 @@
         "IBIT": 135863280,
         "MSBT": 0
       }
+    },
+    {
+      "date": "2026-12-09",
+      "netFlowUsd": 177114317.85,
+      "btcCloseUsd": 50155,
+      "totalNetAssetsUsd": 58719278259.5304,
+      "perEtfUsd": {
+        "BTC": -4209355,
+        "ARKB": 0,
+        "BITB": -6217694.65,
+        "BRRR": 0,
+        "BTCO": 0,
+        "BTCW": 0,
+        "EZBC": 0,
+        "FBTC": 130148565,
+        "GBTC": 0,
+        "HODL": -3521357.5,
+        "IBIT": 60914160,
+        "MSBT": 0
+      }
     }
   ],
   "revisions": [
-    {
-      "checkedAt": "2026-11-05T18:07:35.253Z",
-      "added": 1,
-      "revisedFields": 0,
-      "changes": [],
-      "truncated": false
-    },
     {
       "checkedAt": "2026-11-06T17:34:02.121Z",
       "added": 1,
@@ -14080,6 +14093,18 @@
       "added": 2,
       "revisedFields": 0,
       "changes": [],
+      "truncated": false
+    },
+    {
+      "checkedAt": "2026-12-10T16:58:17.759Z",
+      "added": 1,
+      "revisedFields": 1,
+      "changes": [
+        {
+          "date": "2026-12-08",
+          "field": "btcCloseUsd"
+        }
+      ],
       "truncated": false
     }
   ]
