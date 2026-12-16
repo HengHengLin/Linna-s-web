@@ -4,10 +4,10 @@
   "currency": "USD",
   "status": "ok",
   "error": null,
-  "lastAttemptAt": "2026-12-15T21:50:38.542Z",
-  "lastSuccessAt": "2026-12-15T21:50:38.542Z",
-  "dataAsOf": "2026-12-11",
-  "providerModifiedAt": "2026-12-11T22:00:00Z",
+  "lastAttemptAt": "2026-12-16T13:34:52.385Z",
+  "lastSuccessAt": "2026-12-16T13:34:52.385Z",
+  "dataAsOf": "2026-12-15",
+  "providerModifiedAt": "2026-12-15T22:00:00Z",
   "source": {
     "url": "https://www.tftc.io/bitcoin-etf-flows",
     "dataUrl": "https://www.tftc.io/bitcoin-etf-flows/data.json",
@@ -20,7 +20,7 @@
     "excludedHolidayRows": 16,
     "notes": "第三方汇总；逐基金历史可能有缺口，供应商不追溯修订已存逐基金拆分。总额包含首批十只之外的基金。",
     "incompleteDates": [],
-    "expectedSessions": 733
+    "expectedSessions": 735
   },
   "rows": [
     {
@@ -13999,16 +13999,49 @@
         "IBIT": -75821760,
         "MSBT": 0
       }
+    },
+    {
+      "date": "2026-12-14",
+      "netFlowUsd": -293098053.76,
+      "btcCloseUsd": 46499,
+      "totalNetAssetsUsd": 54255003881.70832,
+      "perEtfUsd": {
+        "BTC": 37174685,
+        "BITB": -3283875.4,
+        "BRRR": 0,
+        "BTCO": 0,
+        "BTCW": 0,
+        "EZBC": 0,
+        "FBTC": -115355271.9,
+        "GBTC": -47973742,
+        "HODL": 0,
+        "IBIT": -153889840,
+        "MSBT": -5602373.699999999,
+        "TBIT": -4167635.7600000002
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "netFlowUsd": -250804207.7,
+      "btcCloseUsd": 45387,
+      "totalNetAssetsUsd": 52619953333.62648,
+      "perEtfUsd": {
+        "BTC": 0,
+        "BITB": 0,
+        "BRRR": 0,
+        "BTCO": 0,
+        "BTCW": 0,
+        "EZBC": 0,
+        "FBTC": -111420474.7,
+        "GBTC": 0,
+        "HODL": 1282387,
+        "IBIT": -140666120,
+        "MSBT": 0,
+        "TBIT": 0
+      }
     }
   ],
   "revisions": [
-    {
-      "checkedAt": "2026-11-10T17:57:23.375Z",
-      "added": 1,
-      "revisedFields": 0,
-      "changes": [],
-      "truncated": false
-    },
     {
       "checkedAt": "2026-11-11T17:56:11.192Z",
       "added": 1,
@@ -14143,6 +14176,13 @@
     {
       "checkedAt": "2026-12-12T17:00:37.209Z",
       "added": 1,
+      "revisedFields": 0,
+      "changes": [],
+      "truncated": false
+    },
+    {
+      "checkedAt": "2026-12-16T13:34:52.385Z",
+      "added": 2,
       "revisedFields": 0,
       "changes": [],
       "truncated": false
