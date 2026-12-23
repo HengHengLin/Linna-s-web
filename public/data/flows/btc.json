@@ -4,10 +4,10 @@
   "currency": "USD",
   "status": "ok",
   "error": null,
-  "lastAttemptAt": "2026-12-23T08:53:52.036Z",
-  "lastSuccessAt": "2026-12-23T08:53:52.036Z",
-  "dataAsOf": "2026-12-21",
-  "providerModifiedAt": "2026-12-21T22:00:00Z",
+  "lastAttemptAt": "2026-12-23T17:26:06.912Z",
+  "lastSuccessAt": "2026-12-23T17:26:06.912Z",
+  "dataAsOf": "2026-12-22",
+  "providerModifiedAt": "2026-12-22T22:00:00Z",
   "source": {
     "url": "https://www.tftc.io/bitcoin-etf-flows",
     "dataUrl": "https://www.tftc.io/bitcoin-etf-flows/data.json",
@@ -20,7 +20,7 @@
     "excludedHolidayRows": 16,
     "notes": "第三方汇总；逐基金历史可能有缺口，供应商不追溯修订已存逐基金拆分。总额包含首批十只之外的基金。",
     "incompleteDates": [],
-    "expectedSessions": 739
+    "expectedSessions": 740
   },
   "rows": [
     {
@@ -14119,16 +14119,29 @@
         "MSBT": 0,
         "TBIT": -23531023.740000002
       }
+    },
+    {
+      "date": "2026-12-22",
+      "netFlowUsd": -77383930.03999999,
+      "btcCloseUsd": 46984,
+      "totalNetAssetsUsd": 53009223980.25208,
+      "perEtfUsd": {
+        "BTC": 0,
+        "BITB": -45009131.4,
+        "BRRR": 0,
+        "BTCO": 0,
+        "BTCW": 0,
+        "EZBC": -13308769.5,
+        "FBTC": -4034062.1,
+        "GBTC": 0,
+        "HODL": 0,
+        "IBIT": 8346880,
+        "MSBT": 7165488.96,
+        "TBIT": -30544336
+      }
     }
   ],
   "revisions": [
-    {
-      "checkedAt": "2026-11-19T10:29:35.942Z",
-      "added": 1,
-      "revisedFields": 0,
-      "changes": [],
-      "truncated": false
-    },
     {
       "checkedAt": "2026-11-20T10:10:02.863Z",
       "added": 1,
@@ -14262,6 +14275,13 @@
     },
     {
       "checkedAt": "2026-12-22T17:36:16.310Z",
+      "added": 1,
+      "revisedFields": 0,
+      "changes": [],
+      "truncated": false
+    },
+    {
+      "checkedAt": "2026-12-23T17:26:06.912Z",
       "added": 1,
       "revisedFields": 0,
       "changes": [],
